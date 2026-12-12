@@ -1,0 +1,16 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <ellipse cx="36" cy="16" rx="22" ry="8" stroke="url(#backend_grad)" stroke-width="4.2"/>
+  <path d="M14 16V34C14 38.4 23.8 42 36 42C48.2 42 58 38.4 58 34V16" stroke="url(#backend_grad)" stroke-width="4.2"/>
+  <path d="M14 34V52C14 56.4 23.8 60 36 60C48.2 60 58 56.4 58 52V34" stroke="url(#backend_grad)" stroke-width="4.2"/>
+  <circle cx="24" cy="28" r="2.5" fill="#00E5E5"/>
+  <circle cx="24" cy="46" r="2.5" fill="#FF7A00"/>
+  <path d="M33 28H48" stroke="#00E58B" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M33 46H48" stroke="#00E5E5" stroke-width="3.6" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="backend_grad" x1="14" y1="8" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5E5"/>
+      <stop offset="0.5" stop-color="#00E58B"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,552 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// FORMULARIOS COMPARTIDOS — MOBILE FIRST
+// ==============================
+
+.form-window {
+  min-width: 0;
+  width: 100%;
+  padding: 20px 18px 24px;
+  border: 1px solid rgba(v.$color-cyan, 0.45);
+  border-radius: 18px;
+  background-color: rgba(v.$color-dark-teal, 0.95);
+  box-shadow: 0 16px 34px rgba(v.$color-black, 0.5);
+
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+
+  &--orange {
+    border-color: rgba(v.$color-orange, 0.55);
+  }
+}
+
+.form-window__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid rgba(v.$color-white, 0.12);
+}
+
+.form-window__dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  span {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+  }
+
+  span:nth-child(1) {
+    background-color: #ff5f57;
+  }
+
+  span:nth-child(2) {
+    background-color: #ffbd2e;
+  }
+
+  span:nth-child(3) {
+    background-color: #28c840;
+  }
+}
+
+.form-window__label {
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-cyan;
+}
+
+.form-window--orange .form-window__label {
+  color: v.$color-orange;
+}
+
+.form-window__heading {
+  font-family: v.$font-primary;
+  font-size: 20px;
+  font-weight: 700;
+  color: v.$color-white;
+}
+
+.academy-form {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+.form-field {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-label {
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  font-weight: 700;
+  color: #d4e8eb;
+}
+
+.form-required {
+  color: v.$color-orange;
+}
+
+.form-optional {
+  font-weight: 400;
+  color: #9cb0b3;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 11px 14px;
+  border: 1px solid rgba(v.$color-white, 0.18);
+  border-radius: 12px;
+  background-color: v.$color-black;
+  color-scheme: dark;
+
+  font-family: v.$font-primary;
+  font-size: 13px;
+  line-height: 1.5;
+  color: v.$color-white;
+
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &::placeholder {
+    color: #7d9295;
+  }
+
+  &:hover {
+    border-color: rgba(v.$color-cyan, 0.5);
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+    border-color: v.$color-cyan;
+  }
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.form-select {
+  cursor: pointer;
+}
+
+// ==============================
+// FILE PICKER Y CONTRASEÑA
+// ==============================
+
+.form-file {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 48px;
+  padding: 8px 12px;
+
+  border: 1px dashed rgba(v.$color-cyan, 0.45);
+  border-radius: 12px;
+  background-color: v.$color-black;
+  cursor: pointer;
+
+  transition: border-color 0.2s ease;
+
+  &:hover {
+    border-color: v.$color-cyan;
+  }
+
+  &:focus-within {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+.form-file__input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.form-file__text {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+
+  font-family: v.$font-primary;
+  font-size: 12px;
+  color: #b7c8ca;
+}
+
+.form-file__button {
+  flex-shrink: 0;
+  padding: 5px 10px;
+  border: 1px solid rgba(v.$color-cyan, 0.45);
+  border-radius: 8px;
+  background-color: v.$color-dark-teal;
+
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-cyan;
+}
+
+.form-password {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.form-password__input {
+  padding-right: 50px;
+}
+
+.form-password__toggle {
+  position: absolute;
+  right: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  padding: 6px;
+  border: 1px solid rgba(v.$color-white, 0.16);
+  border-radius: 8px;
+  background-color: v.$color-dark-teal;
+  cursor: pointer;
+
+  color: v.$color-cyan;
+  transition: border-color 0.2s ease, color 0.2s ease, background-color 0.2s ease;
+
+  &:hover {
+    border-color: v.$color-cyan;
+    color: v.$color-white;
+    background-color: rgba(v.$color-cyan, 0.1);
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+.form-password__icon {
+  width: 18px;
+  height: 18px;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.form-password__toggle[aria-pressed="true"] .form-password__icon--show,
+.form-password__toggle[aria-pressed="false"] .form-password__icon--hide {
+  display: none;
+}
+
+// ==============================
+// SELECTOR DE CURSOS Y TOTAL
+// ==============================
+
+.course-picker {
+  min-width: 0;
+  padding: 14px;
+  border: 1px solid rgba(v.$color-cyan, 0.28);
+  border-radius: 14px;
+  background-color: rgba(v.$color-black, 0.55);
+
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.course-picker__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.course-picker__legend {
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  font-weight: 700;
+  color: #d4e8eb;
+}
+
+.course-picker__toggle-all {
+  min-height: 30px;
+  padding: 4px 10px;
+  border: 1px solid rgba(v.$color-cyan, 0.4);
+  border-radius: 999px;
+  background-color: v.$color-dark-teal;
+  cursor: pointer;
+
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-cyan;
+  transition: border-color 0.2s ease, color 0.2s ease;
+
+  &:hover {
+    border-color: v.$color-orange;
+    color: v.$color-orange;
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+.course-picker__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.course-picker__item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  border: 1px solid rgba(v.$color-white, 0.14);
+  border-radius: 12px;
+  background-color: rgba(v.$color-dark-teal, 0.8);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+    accent-color: v.$color-cyan;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+
+  &:hover {
+    border-color: rgba(v.$color-cyan, 0.55);
+  }
+
+  &.is-selected {
+    border-color: v.$color-cyan;
+    background-color: rgba(v.$color-cyan, 0.1);
+  }
+}
+
+.course-picker__info {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+
+  strong {
+    font-family: v.$font-secondary;
+    font-size: 12px;
+    font-weight: 700;
+    color: v.$color-white;
+  }
+
+  span {
+    font-family: v.$font-primary;
+    font-size: 11px;
+    color: #9cb0b3;
+  }
+}
+
+.course-picker__price {
+  flex-shrink: 0;
+  font-family: v.$font-primary;
+  font-size: 14px;
+  font-weight: 700;
+  color: v.$color-orange;
+}
+
+.course-picker__summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(v.$color-white, 0.12);
+
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  color: #cde0e3;
+
+  strong {
+    font-family: v.$font-primary;
+    font-size: 16px;
+    font-weight: 700;
+    color: v.$color-green;
+  }
+}
+
+// ==============================
+// CHECKBOXES, AVISOS Y FEEDBACK
+// ==============================
+
+.form-check {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+
+  font-family: v.$font-primary;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #b7c8ca;
+
+  input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin-top: 2px;
+    flex-shrink: 0;
+    accent-color: v.$color-cyan;
+    cursor: pointer;
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+
+  a {
+    color: v.$color-yellow;
+    text-decoration: underline;
+    border-radius: 4px;
+
+    &:hover {
+      color: v.$color-orange;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.form-notice {
+  padding: 10px 12px;
+  border: 1px solid rgba(v.$color-green, 0.3);
+  border-radius: 10px;
+  background-color: v.$color-black;
+
+  font-family: v.$font-primary;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #b7c8ca;
+
+  code {
+    color: v.$color-cyan;
+  }
+}
+
+.form-feedback {
+  padding: 12px 14px;
+  border-radius: 12px;
+  font-family: v.$font-primary;
+  font-size: 12px;
+  line-height: 1.55;
+
+  &[hidden] {
+    display: none;
+  }
+
+  &.is-success {
+    border: 1px solid rgba(v.$color-green, 0.55);
+    background-color: rgba(v.$color-green, 0.12);
+    color: #e4f7ee;
+  }
+
+  &.is-error {
+    border: 1px solid rgba(v.$color-red, 0.65);
+    background-color: rgba(v.$color-red, 0.14);
+    color: #ffe4e2;
+  }
+}
+
+.form-submit {
+  width: 100%;
+  text-align: center;
+}
+
+.form-switch {
+  text-align: center;
+  font-family: v.$font-primary;
+  font-size: 12px;
+  color: #b7c8ca;
+
+  a {
+    color: v.$color-cyan;
+    font-weight: 700;
+    border-radius: 4px;
+
+    &:hover {
+      color: v.$color-yellow;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+}
+
+// ==============================
+// TABLET (768px+)
+// ==============================
+
+@include m.tablet {
+  .form-window {
+    padding: 28px 28px 30px;
+  }
+
+  .academy-form--grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+  }
+
+  .form-field--full {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .form-input,
+  .form-select,
+  .form-textarea,
+  .form-file,
+  .course-picker__toggle-all,
+  .course-picker__item {
+    transition: none;
+  }
+}

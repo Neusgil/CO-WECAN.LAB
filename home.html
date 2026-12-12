@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="co-Wecan.lab, academia de desarrollo web. Aprende programación, diseño web e inteligencia artificial con proyectos reales."
+    />
+    <meta
+      property="og:title"
+      content="Home | co-Wecan.lab — Academia de Desarrollo Web"
+    />
+    <meta
+      property="og:description"
+      content="Descubre nuestros últimos cursos de desarrollo web e IA, conoce a nuestro equipo y mantente al día en el blog."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Home | co-Wecan.lab — Academia de Desarrollo Web</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "EducationalOrganization",
+        "name": "co-Wecan.lab",
+        "description": "Academia online de desarrollo web frontend, backend e inteligencia artificial con metodología práctica.",
+        "email": "hola@co-wecan.lab",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "C/ de la Innovación, 24",
+          "addressLocality": "Madrid",
+          "postalCode": "28001",
+          "addressCountry": "ES"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="home">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li>
+            <a href="./home.html" aria-current="page">
+              <span>Home</span>
+              <span class="academy-nav__badge">Actual</span>
+            </a>
+          </li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="home-main">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__inner">
+          <div class="hero__content">
+            <p class="hero__badge">
+              <span class="hero__badge-dot" aria-hidden="true"></span>
+              <span>Formación práctica · Web &amp; IA</span>
+            </p>
+
+            <h1 id="hero-title" class="hero__title">
+              <span class="hero__kicker">Academia de Desarrollo Web</span>
+              <span>Aprende <em>hoy,</em></span>
+              <span class="hero__title-accent">construye tu futuro.</span>
+            </h1>
+
+            <p class="hero__description">
+              En <strong>co-Wecan.lab</strong> te preparamos para dar el salto
+              al desarrollo web real con HTML, CSS, Sass, JavaScript y
+              herramientas de inteligencia artificial.
+            </p>
+          </div>
+
+          <div class="hero__code" aria-hidden="true">
+            <div class="hero__code-header">
+              <div class="hero__code-dots">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="hero__code-file">academia.js</span>
+            </div>
+
+            <pre class="hero__code-body"><code><span class="code-kw">const</span> <span class="code-var">academia</span> = <span class="code-str">"co-Wecan.lab"</span>;
+<span class="code-kw">const</span> <span class="code-var">enfoque</span> = [
+  <span class="code-str">"HTML5 &amp; Sass 7-1"</span>,
+  <span class="code-str">"JavaScript moderno"</span>,
+  <span class="code-str">"IA aplicada"</span>
+];
+
+<span class="code-kw">function</span> <span class="code-fn">construirFuturo</span>() {
+  <span class="code-kw">return</span> <span class="code-bool">proyectosReales</span>;
+}</code></pre>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-preview" aria-labelledby="about-title">
+        <div class="about-preview__card">
+          <div class="about-preview__intro">
+            <p class="about-preview__label">¿QUIÉNES SOMOS?</p>
+
+            <h2 id="about-title" class="about-preview__title">
+              <span class="about-preview__learn">Aprendemos</span> juntos.<br />
+              <span class="about-preview__grow">Crecemos</span>
+              <span class="about-preview__together">juntos.</span>
+            </h2>
+          </div>
+
+          <div class="about-preview__body">
+            <p class="about-preview__description">
+              Somos un equipo de profesionales del sector tecnológico con más de
+              10 años de experiencia formando y desarrollando proyectos web.
+            </p>
+
+            <a class="about-preview__link" href="./quienes-somos.html">
+              <span>Conócenos</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="courses-preview" aria-labelledby="courses-title">
+        <div class="section-header">
+          <h2 id="courses-title" class="section-header__title">
+            // NUEVOS CURSOS
+          </h2>
+
+          <a class="section-header__link" href="./cursos.html">
+            <span>Ver todos los cursos</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="courses-preview__cards">
+          <article class="course-card">
+            <div class="course-card__top">
+              <div class="course-card__window" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="course-card__tag">Nuevo · Práctico</span>
+            </div>
+
+            <div class="course-card__heading">
+              <div class="course-card__icon-box">
+                <img
+                  src="./icons/antigravity-icon.svg"
+                  alt=""
+                  width="30"
+                  height="30"
+                  class="course-card__icon"
+                />
+              </div>
+
+              <h3 class="course-card__title">
+                IA GOOGLE<br />
+                <span>ANTIGRAVITY</span>
+              </h3>
+            </div>
+
+            <p class="course-card__description">
+              Aprende a desarrollar aplicaciones con agentes de inteligencia
+              artificial.
+            </p>
+
+            <a class="course-card__link" href="./curso-antigravity.html">
+              <span>Ver curso</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+
+          <article class="course-card">
+            <div class="course-card__top">
+              <div class="course-card__window" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="course-card__tag">UX/UI + IA</span>
+            </div>
+
+            <div class="course-card__heading">
+              <div class="course-card__icon-box">
+                <img
+                  src="./icons/design-ia-icon.svg"
+                  alt=""
+                  width="30"
+                  height="30"
+                  class="course-card__icon"
+                />
+              </div>
+
+              <h3 class="course-card__title">
+                DISEÑA CON<br />
+                <span>IA</span>
+              </h3>
+            </div>
+
+            <p class="course-card__description">
+              Aprende a crear diseños y proyectos visuales utilizando la
+              inteligencia artificial.
+            </p>
+
+            <a class="course-card__link" href="./curso-diseno-ia.html">
+              <span>Ver curso</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </article>
+        </div>
+      </section>
+
+      <section class="news-preview" aria-labelledby="news-title">
+        <div class="section-header">
+          <h2 id="news-title" class="section-header__title news-title-accent">
+            // ÚLTIMAS NOTICIAS
+          </h2>
+
+          <a class="section-header__link" href="./blog.html">
+            <span>Ver todas las noticias</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="news-preview__articles">
+          <article>
+            <a href="./noticia-antigravity.html" class="news-card">
+              <div class="news-card__meta">
+                <span class="news-card__tag">IA &amp; Automatización</span>
+                <time class="news-card__date" datetime="2026-12">Dic 2026</time>
+              </div>
+
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Google Antigravity incorpora nuevas herramientas de
+                  automatización
+                </h3>
+                <span class="news-card__arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+          </article>
+
+          <article>
+            <a href="./noticia-chrome.html" class="news-card">
+              <div class="news-card__meta">
+                <span class="news-card__tag">CSS &amp; Frontend</span>
+                <time class="news-card__date" datetime="2026-12">Dic 2026</time>
+              </div>
+
+              <div class="news-card__body">
+                <h3 class="news-card__title">
+                  Chrome 154 incorpora nuevas funciones para CSS y diseño web
+                </h3>
+                <span class="news-card__arrow" aria-hidden="true">→</span>
+              </div>
+            </a>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

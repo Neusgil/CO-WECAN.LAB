@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Conoce al equipo docente de co-Wecan.lab, nuestra metodología práctica en desarrollo web e inteligencia artificial y nuestra filosofía de enseñanza."
+    />
+    <meta
+      property="og:title"
+      content="Quiénes somos | co-Wecan.lab — Academia de Desarrollo Web"
+    />
+    <meta
+      property="og:description"
+      content="Equipo de profesionales en activo especializados en frontend, backend, UX/UI, rendimiento e inteligencia artificial."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Quiénes somos | co-Wecan.lab — Academia de Desarrollo Web</title>
+  </head>
+
+  <body class="about-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li>
+            <a href="./quienes-somos.html" aria-current="page">
+              <span>Quiénes somos</span>
+              <span class="academy-nav__badge">Actual</span>
+            </a>
+          </li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="about-main">
+      <section class="about-hero" aria-labelledby="about-page-title">
+        <div class="about-hero__inner">
+          <div class="about-hero__content">
+            <p class="about-hero__badge">
+              <span class="about-hero__badge-dot" aria-hidden="true"></span>
+              <span>Quiénes somos</span>
+            </p>
+
+            <h1 id="about-page-title" class="about-hero__title">
+              <span class="about-hero__learn">Aprendemos</span> juntos.<br />
+              <span class="about-hero__grow">Crecemos</span>
+              <span class="about-hero__together">juntos.</span>
+            </h1>
+
+            <p class="about-hero__description">
+              En <strong>co-Wecan.lab</strong> somos un equipo de cinco
+              profesionales en activo que combinan el desarrollo web real con la
+              mentoría cercana para acompañarte desde los fundamentos hasta tus
+              primeros proyectos profesionales.
+            </p>
+          </div>
+
+          <figure class="about-hero__media">
+            <picture>
+              <source
+                media="(min-width: 768px)"
+                srcset="./images/team-group-desktop.jpg"
+                width="1344"
+                height="756"
+              />
+              <img
+                src="./images/team-group-mobile.jpg"
+                alt="Equipo docente de cinco profesores de co-Wecan.lab en el espacio de trabajo"
+                width="750"
+                height="422"
+                class="about-hero__img"
+              />
+            </picture>
+            <figcaption class="about-hero__caption">
+              Equipo docente de co-Wecan.lab en el estudio
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="about-values" aria-labelledby="values-title">
+        <div class="about-values__grid">
+          <article class="about-values__card">
+            <p class="about-values__tag">// METODOLOGÍA</p>
+            <h2 id="values-title" class="about-values__title">
+              Aprender haciendo con criterio técnico
+            </h2>
+            <p class="about-values__text">
+              Priorizamos la práctica guiada sobre código real, cuidando desde el
+              primer día la arquitectura, el diseño responsive, el SEO técnico y
+              la accesibilidad web.
+            </p>
+          </article>
+
+          <article class="about-values__card">
+            <p class="about-values__tag about-values__tag--orange">
+              // ACOMPAÑAMIENTO
+            </p>
+            <h2 class="about-values__title">
+              Mentoría directa y código revisado
+            </h2>
+            <p class="about-values__text">
+              Cada ejercicio y proyecto cuenta con seguimiento real para detectar
+              errores de base, entender por qué ocurren y consolidar buenas
+              prácticas profesionales.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="team-section" aria-labelledby="team-title">
+        <div class="team-section__header">
+          <div>
+            <p class="team-section__kicker">// EQUIPO DOCENTE</p>
+            <h2 id="team-title" class="team-section__title">
+              Conoce a tus profesores
+            </h2>
+          </div>
+          <a class="team-section__link" href="./cursos.html">
+            <span>Ver cursos</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+
+        <div class="team-grid">
+          <article class="teacher-card teacher-card--cyan">
+            <div class="teacher-card__media">
+              <img
+                src="./images/teacher-1.jpg"
+                alt="Retrato de Laura Méndez, Dirección Académica y Frontend"
+                width="720"
+                height="720"
+                loading="lazy"
+                class="teacher-card__img"
+              />
+            </div>
+            <div class="teacher-card__body">
+              <p class="teacher-card__role">Dirección Académica &amp; Frontend</p>
+              <h3 class="teacher-card__name">Laura Méndez</h3>
+              <p class="teacher-card__stack">
+                HTML5 · CSS3 · Sass · Accesibilidad
+              </p>
+              <p class="teacher-card__bio">
+                Especialista en arquitectura frontend, sistemas de diseño y
+                estándares WCAG aplicados a productos reales.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card teacher-card--orange">
+            <div class="teacher-card__media">
+              <img
+                src="./images/teacher-2.jpg"
+                alt="Retrato de Carlos Navarro, Arquitectura Full Stack y Backend"
+                width="270"
+                height="270"
+                loading="lazy"
+                class="teacher-card__img"
+              />
+            </div>
+            <div class="teacher-card__body">
+              <p class="teacher-card__role">
+                Arquitectura Full Stack &amp; Backend
+              </p>
+              <h3 class="teacher-card__name">Carlos Navarro</h3>
+              <p class="teacher-card__stack">
+                JavaScript · APIs · Arquitectura
+              </p>
+              <p class="teacher-card__bio">
+                Ingeniero de software enfocado en código limpio, escalabilidad y
+                mentoría práctica paso a paso.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card teacher-card--green">
+            <div class="teacher-card__media">
+              <img
+                src="./images/teacher-3.jpg"
+                alt="Retrato de Sofía Herrera, Diseño UX/UI y Sistemas Visuales"
+                width="220"
+                height="220"
+                loading="lazy"
+                class="teacher-card__img"
+              />
+            </div>
+            <div class="teacher-card__body">
+              <p class="teacher-card__role">
+                Diseño UX/UI &amp; Sistemas Visuales
+              </p>
+              <h3 class="teacher-card__name">Sofía Herrera</h3>
+              <p class="teacher-card__stack">
+                Figma · Responsive · UX Research
+              </p>
+              <p class="teacher-card__bio">
+                Diseñadora de producto digital especializada en interfaces
+                intuitivas Mobile First y conversión.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card teacher-card--cyan">
+            <div class="teacher-card__media">
+              <img
+                src="./images/teacher-4.jpg"
+                alt="Retrato de Kenji Sato, JavaScript, Rendimiento y Testing"
+                width="270"
+                height="270"
+                loading="lazy"
+                class="teacher-card__img"
+              />
+            </div>
+            <div class="teacher-card__body">
+              <p class="teacher-card__role">
+                JavaScript, Rendimiento &amp; Testing
+              </p>
+              <h3 class="teacher-card__name">Kenji Sato</h3>
+              <p class="teacher-card__stack">
+                JS ES6+ · Vite · Core Web Vitals
+              </p>
+              <p class="teacher-card__bio">
+                Desarrollador frontend centrado en optimización de carga,
+                automatización y calidad de código.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card teacher-card--orange">
+            <div class="teacher-card__media">
+              <img
+                src="./images/teacher-5.jpg"
+                alt="Retrato de Elena Rojas, IA Aplicada y Flujos con Agentes"
+                width="720"
+                height="720"
+                loading="lazy"
+                class="teacher-card__img"
+              />
+            </div>
+            <div class="teacher-card__body">
+              <p class="teacher-card__role">
+                IA Aplicada &amp; Flujos con Agentes
+              </p>
+              <h3 class="teacher-card__name">Elena Rojas</h3>
+              <p class="teacher-card__stack">
+                IA Generativa · Automatización · SEO
+              </p>
+              <p class="teacher-card__bio">
+                Consultora técnica especializada en integrar herramientas de IA
+                y posicionamiento orgánico en proyectos web.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

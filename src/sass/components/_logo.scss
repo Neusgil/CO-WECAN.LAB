@@ -1,0 +1,171 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// LOGO COMPARTIDO
+// ==============================
+
+.logo {
+  display: inline-flex;
+  flex-shrink: 0;
+  border-radius: 6px;
+
+  font-family: v.$font-primary;
+  font-weight: 700;
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 3px;
+  }
+}
+
+.logo--compact {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+
+  .logo__symbol {
+    font-size: 20px;
+    letter-spacing: -3px;
+  }
+
+  .logo__slash {
+    font-size: 22px;
+  }
+
+  .logo__name {
+    margin-top: 0;
+    font-size: 15px;
+    letter-spacing: -0.5px;
+  }
+}
+
+.logo--sm {
+  gap: 8px;
+
+  .logo__symbol {
+    font-size: 16px;
+    letter-spacing: -3px;
+  }
+
+  .logo__slash {
+    font-size: 17px;
+  }
+
+  .logo__name {
+    font-size: 13px;
+    letter-spacing: -0.5px;
+  }
+}
+
+.logo--stacked {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+
+  .logo__symbol {
+    font-size: 28px;
+    letter-spacing: -3.5px;
+  }
+
+  .logo__slash {
+    font-size: 30px;
+  }
+
+  .logo__text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .logo__name {
+    margin-top: 4px;
+    font-size: 15px;
+    letter-spacing: -0.5px;
+  }
+}
+
+.logo__symbol {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.logo__bracket {
+  color: v.$color-cyan;
+}
+
+.logo__slash {
+  color: v.$color-orange;
+  font-weight: 700;
+}
+
+.logo__name {
+  display: inline-flex;
+  align-items: baseline;
+  line-height: 1;
+  font-weight: 700;
+}
+
+.logo__co {
+  color: v.$color-cyan;
+}
+
+.logo__wecan {
+  color: v.$color-white;
+
+  span {
+    color: v.$color-orange;
+  }
+}
+
+.logo__lab {
+  color: v.$color-white;
+}
+
+.logo__subtitle {
+  margin-top: 4px;
+
+  font-family: v.$font-secondary;
+  font-size: 9px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+
+  color: #d4e8eb;
+  white-space: nowrap;
+}
+
+@include m.desktop {
+  .logo--stacked {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    text-align: left;
+
+    .logo__symbol {
+      font-size: 32px;
+      letter-spacing: -3.5px;
+    }
+
+    .logo__slash {
+      font-size: 34px;
+    }
+
+    .logo__text {
+      align-items: flex-start;
+    }
+
+    .logo__name {
+      margin-top: 0;
+      font-size: 21px;
+    }
+
+    .logo__subtitle {
+      margin-top: 3px;
+      font-size: 10px;
+    }
+  }
+}

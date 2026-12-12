@@ -1,0 +1,183 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// LOGIN — MOBILE FIRST
+// ==============================
+
+body.login-page {
+  background-color: v.$color-dark-navy;
+  color: v.$color-white;
+}
+
+.login-main {
+  flex: 1;
+  width: 100%;
+}
+
+.login-section {
+  padding: 48px 20px 210px;
+
+  background-color: v.$color-dark-navy;
+  background-image: radial-gradient(
+      circle at 86% 12%,
+      rgba(v.$color-cyan, 0.14),
+      transparent 44%
+    ),
+    radial-gradient(
+      circle at 12% 85%,
+      rgba(v.$color-orange, 0.1),
+      transparent 44%
+    ),
+    linear-gradient(to right, rgba(v.$color-cyan, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(v.$color-cyan, 0.04) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 24px 24px, 24px 24px;
+}
+
+.login-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 32px;
+}
+
+.login-info {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.login-info__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 5px 12px;
+  border: 1px solid rgba(v.$color-cyan, 0.55);
+  border-radius: 999px;
+  background-color: v.$color-dark-teal;
+
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-cyan;
+}
+
+.login-info__badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: v.$color-cyan;
+}
+
+.login-info__title {
+  font-family: v.$font-primary;
+  font-size: clamp(24px, 7.2vw, 34px);
+  font-weight: 700;
+  line-height: 1.15;
+  color: v.$color-white;
+}
+
+.login-info__cyan {
+  color: v.$color-cyan;
+}
+
+.login-info__lead {
+  font-family: v.$font-primary;
+  font-size: 14px;
+  line-height: 1.65;
+  color: #d4e8eb;
+}
+
+.login-info__card {
+  width: 100%;
+  padding: 20px 18px;
+  border: 1px solid rgba(v.$color-white, 0.14);
+  border-radius: 16px;
+  background-color: rgba(v.$color-dark-teal, 0.9);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-info__kicker {
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-green;
+}
+
+.login-info__text {
+  font-family: v.$font-primary;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #d4e8eb;
+}
+
+.login-info__courses-link {
+  align-self: flex-start;
+  padding: 2px 2px;
+  border-radius: 4px;
+
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  font-weight: 700;
+  color: v.$color-orange;
+
+  &:hover {
+    color: v.$color-yellow;
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+// ==============================
+// TABLET (768px+)
+// ==============================
+
+@include m.tablet {
+  .login-section {
+    padding: 72px 40px 250px;
+  }
+
+  .login-layout {
+    max-width: 680px;
+    margin-inline: auto;
+    gap: 36px;
+  }
+
+  .login-info__title {
+    font-size: 36px;
+  }
+
+  .login-info__lead {
+    font-size: 15px;
+  }
+}
+
+// ==============================
+// DESKTOP (1200px+)
+// ==============================
+
+@include m.desktop {
+  .login-section {
+    padding: 96px max(56px, calc((100% - 1100px) / 2)) 300px;
+  }
+
+  .login-layout {
+    max-width: none;
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+    align-items: center;
+    gap: 52px;
+  }
+
+  .login-info__title {
+    font-size: 40px;
+  }
+}

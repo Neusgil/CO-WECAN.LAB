@@ -1,0 +1,452 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// QUIÉNES SOMOS — MOBILE FIRST
+// ==============================
+
+body.about-page {
+  background-color: v.$color-dark-navy;
+  color: v.$color-white;
+}
+
+.about-main {
+  flex: 1;
+  width: 100%;
+}
+
+// ==============================
+// HERO + FOTO GRUPAL — MOBILE
+// ==============================
+
+.about-hero {
+  padding: 40px 16px 48px;
+  border-bottom: 1px solid rgba(v.$color-white, 0.1);
+
+  background-color: v.$color-dark-navy;
+  background-image: radial-gradient(
+      circle at 85% 15%,
+      rgba(v.$color-cyan, 0.14),
+      transparent 46%
+    ),
+    radial-gradient(
+      circle at 12% 90%,
+      rgba(v.$color-orange, 0.1),
+      transparent 44%
+    ),
+    linear-gradient(to right, rgba(v.$color-cyan, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(v.$color-cyan, 0.05) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 100%, 22px 22px, 22px 22px;
+}
+
+.about-hero__inner {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.about-hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.about-hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 5px 12px;
+  border: 1px solid rgba(v.$color-green, 0.55);
+  border-radius: 999px;
+  background-color: v.$color-dark-teal;
+
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  color: v.$color-green;
+}
+
+.about-hero__badge-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: v.$color-green;
+}
+
+.about-hero__title {
+  font-family: v.$font-primary;
+  font-size: clamp(26px, 7.6vw, 34px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -0.8px;
+  color: v.$color-white;
+}
+
+.about-hero__learn {
+  color: v.$color-cyan;
+}
+
+.about-hero__grow {
+  color: v.$color-green;
+}
+
+.about-hero__together {
+  color: v.$color-orange;
+}
+
+.about-hero__description {
+  max-width: 50ch;
+
+  font-family: v.$font-secondary;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d4e8eb;
+
+  strong {
+    color: v.$color-white;
+  }
+}
+
+.about-hero__media {
+  overflow: hidden;
+  border: 1px solid rgba(v.$color-cyan, 0.5);
+  border-radius: 16px;
+  background-color: v.$color-black;
+  box-shadow: 0 20px 44px rgba(v.$color-black, 0.55),
+    0 0 24px rgba(v.$color-cyan, 0.1);
+}
+
+.about-hero__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.about-hero__caption {
+  padding: 10px 14px;
+  border-top: 1px solid rgba(v.$color-white, 0.1);
+  background-color: v.$color-dark-teal;
+
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  color: #b7c8ca;
+}
+
+// ==============================
+// VALORES DE LA ACADEMIA — MOBILE
+// ==============================
+
+.about-values {
+  padding: 64px 16px 0;
+}
+
+.about-values__grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-values__card {
+  padding: 20px;
+  border: 1px solid rgba(v.$color-white, 0.14);
+  border-radius: 16px;
+  background-color: v.$color-dark-teal;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.about-values__tag {
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: v.$color-cyan;
+
+  &--orange {
+    color: v.$color-orange;
+  }
+}
+
+.about-values__title {
+  font-family: v.$font-primary;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+  color: v.$color-white;
+}
+
+.about-values__text {
+  font-family: v.$font-secondary;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #d4e8eb;
+}
+
+// ==============================
+// EQUIPO DOCENTE — MOBILE
+// ==============================
+
+.team-section {
+  padding: 64px 16px 68px;
+}
+
+.team-section__header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 12px;
+
+  margin-bottom: 24px;
+}
+
+.team-section__kicker {
+  margin-bottom: 6px;
+
+  font-family: v.$font-secondary;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: v.$color-cyan;
+}
+
+.team-section__title {
+  font-family: v.$font-primary;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: v.$color-white;
+}
+
+.team-section__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  min-height: 36px;
+  padding: 4px 2px;
+  border-radius: 6px;
+
+  font-family: v.$font-secondary;
+  font-size: 13px;
+  font-weight: 700;
+  color: v.$color-orange;
+
+  transition: color 0.2s ease;
+
+  &:hover {
+    color: v.$color-yellow;
+    text-decoration: underline;
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+.team-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.teacher-card {
+  width: 100%;
+  padding: 16px;
+
+  border: 1px solid rgba(v.$color-cyan, 0.55);
+  border-radius: 16px;
+  background-color: v.$color-dark-teal;
+  box-shadow: 0 12px 28px rgba(v.$color-black, 0.38);
+
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  &--orange {
+    border-color: rgba(v.$color-orange, 0.55);
+
+    .teacher-card__role {
+      color: v.$color-orange;
+    }
+  }
+
+  &--green {
+    border-color: rgba(v.$color-green, 0.55);
+
+    .teacher-card__role {
+      color: v.$color-green;
+    }
+  }
+}
+
+.teacher-card__media {
+  overflow: hidden;
+  border: 1px solid rgba(v.$color-white, 0.12);
+  border-radius: 12px;
+  background-color: v.$color-black;
+}
+
+.teacher-card__img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 20%;
+}
+
+.teacher-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.teacher-card__role {
+  font-family: v.$font-secondary;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: v.$color-cyan;
+}
+
+.teacher-card__name {
+  font-family: v.$font-primary;
+  font-size: 18px;
+  font-weight: 700;
+  color: v.$color-white;
+}
+
+.teacher-card__stack {
+  font-family: v.$font-secondary;
+  font-size: 12px;
+  color: #9fb1b3;
+}
+
+.teacher-card__bio {
+  margin-top: 4px;
+
+  font-family: v.$font-secondary;
+  font-size: 13px;
+  line-height: 1.55;
+  color: #d4e8eb;
+}
+
+// ==============================
+// TABLET (768px)
+// ==============================
+
+@include m.tablet {
+  .about-hero {
+    padding: 64px 32px 72px;
+  }
+
+  .about-hero__title {
+    font-size: 38px;
+  }
+
+  .about-hero__description {
+    font-size: 15px;
+  }
+
+  .about-values {
+    padding: 80px 32px 0;
+  }
+
+  .about-values__grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .about-values__card {
+    padding: 26px;
+  }
+
+  .team-section {
+    padding: 80px 32px 88px;
+  }
+
+  .team-section__header {
+    margin-bottom: 32px;
+  }
+
+  .team-section__title {
+    font-size: 28px;
+  }
+
+  .team-grid {
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .teacher-card {
+    width: calc(50% - 12px);
+  }
+}
+
+// ==============================
+// DESKTOP (1200px+)
+// ==============================
+
+@include m.desktop {
+  .about-hero {
+    padding: 84px max(48px, calc((100% - 1280px) / 2)) 92px;
+  }
+
+  .about-hero__inner {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 48px;
+  }
+
+  .about-hero__title {
+    font-size: 44px;
+    letter-spacing: -1px;
+  }
+
+  .about-hero__description {
+    font-size: 16px;
+  }
+
+  .about-values {
+    padding: 96px max(48px, calc((100% - 1280px) / 2)) 0;
+  }
+
+  .about-values__card {
+    padding: 32px;
+  }
+
+  .team-section {
+    padding: 96px max(48px, calc((100% - 1280px) / 2)) 112px;
+  }
+
+  .team-section__title {
+    font-size: 32px;
+  }
+
+  .team-grid {
+    gap: 28px;
+  }
+
+  .teacher-card {
+    width: calc(33.333% - 19px);
+    padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .team-section__link {
+    transition: none;
+  }
+}

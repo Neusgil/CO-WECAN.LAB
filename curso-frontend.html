@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Curso Frontend Moderno (HTML5, Sass y JavaScript) de co-Wecan.lab. Aprende maquetación semántica, arquitectura Sass 7-1, accesibilidad WCAG y Vite."
+    />
+    <meta
+      property="og:title"
+      content="Frontend Moderno: HTML5, Sass & JS | co-Wecan.lab"
+    />
+    <meta
+      property="og:description"
+      content="Itinerario práctico de 10 semanas desde cero para construir webs responsive, accesibles y bien estructuradas."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Frontend Moderno (HTML5, Sass &amp; JS) | Cursos — co-Wecan.lab</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Frontend Moderno: HTML5, Sass & JS",
+        "description": "Aprende maquetación semántica HTML5, arquitectura Sass 7-1, accesibilidad WCAG 2.2, JavaScript modular y Vite.",
+        "inLanguage": "es",
+        "provider": {
+          "@type": "EducationalOrganization",
+          "name": "co-Wecan.lab"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "390",
+          "priceCurrency": "EUR"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="course-detail-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="course-detail-main">
+      <section class="course-detail" aria-labelledby="course-detail-title">
+        <div class="course-detail__container">
+          <nav class="course-breadcrumb" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./cursos.html">Cursos</a></li>
+              <li aria-current="page">Frontend Moderno</li>
+            </ol>
+          </nav>
+
+          <header class="course-detail__hero">
+            <div class="course-detail__hero-top">
+              <div class="course-detail__icon-box">
+                <img
+                  src="./icons/frontend-icon.svg"
+                  alt=""
+                  width="34"
+                  height="34"
+                  class="course-detail__icon"
+                />
+              </div>
+
+              <div class="course-detail__badges">
+                <span class="course-card__tag">Frontend · Base</span>
+                <span class="course-detail__level">Nivel: Desde cero</span>
+              </div>
+            </div>
+
+            <h1 id="course-detail-title" class="course-detail__title">
+              Frontend Moderno: <span>HTML5, Sass &amp; JS</span>
+            </h1>
+
+            <p class="course-detail__lead">
+              Construye sitios web multipágina profesionales con código limpio,
+              metodología Mobile First, arquitectura Sass 7-1, accesibilidad
+              WCAG 2.2 AA, SEO técnico e interactividad con JavaScript modular.
+            </p>
+
+            <dl class="course-detail__stats">
+              <div>
+                <dt>Duración</dt>
+                <dd>10 semanas</dd>
+              </div>
+              <div>
+                <dt>Modalidad</dt>
+                <dd>Online en directo + tutorías</dd>
+              </div>
+              <div>
+                <dt>Dedicación</dt>
+                <dd>8 h / semana</dd>
+              </div>
+              <div>
+                <dt>Proyecto final</dt>
+                <dd>Web multipágina compilada con Vite</dd>
+              </div>
+            </dl>
+          </header>
+
+          <div class="course-detail__grid">
+            <div class="course-detail__content">
+              <section class="course-detail__block" aria-labelledby="learn-heading">
+                <h2 id="learn-heading">// LO QUE APRENDERÁS</h2>
+                <ul class="course-checklist">
+                  <li>
+                    Maquetar documentos HTML5 semánticos con jerarquía lógica de
+                    encabezados, formularios accesibles y metadatos SEO.
+                  </li>
+                  <li>
+                    Dominar Flexbox, CSS Grid, diseño fluido con <code>clamp()</code> y
+                    estrategia Mobile First en 375 px, 768 px y 1200 px+.
+                  </li>
+                  <li>
+                    Organizar estilos a escala mediante Sass con patrón 7-1,
+                    variables, mixins reutilizables y <code>@use</code> moderno.
+                  </li>
+                  <li>
+                    Programar interactividad accesible con JavaScript ES6+ y
+                    publicar el build optimizado con Vite en GitHub Pages.
+                  </li>
+                </ul>
+              </section>
+
+              <section class="course-detail__block" aria-labelledby="syllabus-heading">
+                <h2 id="syllabus-heading">// TEMARIO POR MÓDULOS</h2>
+                <ol class="syllabus-list">
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion" open>
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">01</span>
+                        <span class="syllabus-accordion__title">HTML5 semántico, SEO técnico y accesibilidad</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Landmarks, tablas, formularios con validación nativa,
+                        etiquetas ARIA esenciales y navegación por teclado.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">02</span>
+                        <span class="syllabus-accordion__title">CSS moderno, Flexbox, Grid y Mobile First</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Layouts adaptables sin desbordamientos, imágenes
+                        responsive con <code>&lt;picture&gt;</code> y optimización de Core Web Vitals.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">03</span>
+                        <span class="syllabus-accordion__title">Arquitectura Sass 7-1 y sistemas de componentes</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Separación en abstracts, base, layout, components y
+                        pages para mantener hojas de estilo escalables.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">04</span>
+                        <span class="syllabus-accordion__title">JavaScript modular, DOM y compilación con Vite</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Menús desplegables accesibles, gestión de eventos, build
+                        de producción con rutas relativas y despliegue web.
+                      </p>
+                    </details>
+                  </li>
+                </ol>
+              </section>
+
+              <section class="course-outcome" aria-label="Proyecto práctico y docentes">
+                <article class="course-outcome__card course-outcome__card--project">
+                  <p class="course-outcome__kicker">// PROYECTO QUE CONSTRUIRÁS</p>
+                  <h3>Web multipágina completa con Sass 7-1 y Vite</h3>
+                  <p>
+                    Maquetarás un sitio profesional de 375 px a 1920 px con
+                    componentes reutilizables, menú accesible y despliegue público.
+                  </p>
+                </article>
+
+                <article class="course-outcome__card course-outcome__card--mentors">
+                  <p class="course-outcome__kicker">// DOCENTES DEL PROGRAMA</p>
+
+                  <ul class="course-outcome__mentor-list">
+                    <li class="course-outcome__mentor-item">
+                      <img
+                        src="./images/teacher-1.jpg"
+                        alt="Laura Méndez, Dirección Académica y Frontend"
+                        width="56"
+                        height="56"
+                        loading="lazy"
+                        class="course-outcome__photo"
+                      />
+                      <div>
+                        <h3>Laura Méndez</h3>
+                        <p>HTML5, Sass &amp; Accesibilidad</p>
+                      </div>
+                    </li>
+
+                    <li class="course-outcome__mentor-item">
+                      <img
+                        src="./images/teacher-4.jpg"
+                        alt="Kenji Sato, JavaScript, Vite y Rendimiento"
+                        width="56"
+                        height="56"
+                        loading="lazy"
+                        class="course-outcome__photo"
+                      />
+                      <div>
+                        <h3>Kenji Sato</h3>
+                        <p>JavaScript ES6+, Vite &amp; Rendimiento</p>
+                      </div>
+                    </li>
+                  </ul>
+
+                  <a class="course-outcome__link" href="./quienes-somos.html#team-title">
+                    Ver equipo docente →
+                  </a>
+                </article>
+              </section>
+            </div>
+
+            <aside class="course-detail__aside" aria-label="Resumen e inscripción">
+              <div class="course-aside-card">
+                <p class="course-aside-card__eyebrow">// FICHA DEL PROGRAMA</p>
+                <h2 class="course-aside-card__title">Información clave</h2>
+
+                <div class="course-aside-card__price">
+                  <span class="course-aside-card__price-value">390 €</span>
+                  <span class="course-aside-card__price-note">Acceso completo · 10 semanas online</span>
+                </div>
+
+                <div class="course-aside-card__group">
+                  <h3>Requisitos previos</h3>
+                  <p>
+                    Ninguno. Empezamos desde los fundamentos del navegador hasta
+                    el empaquetado final de producción.
+                  </p>
+                </div>
+
+                <div class="course-aside-card__group">
+                  <h3>Herramientas</h3>
+                  <p>HTML5, CSS3, Sass, JavaScript, Vite, Git y GitHub Pages.</p>
+                </div>
+
+                <div class="course-aside-card__actions">
+                  <a class="btn btn--primary" href="./registro.html?curso=frontend">
+                    Solicitar plaza →
+                  </a>
+                  <a class="btn btn--secondary" href="./contacto.html">
+                    Consultar dudas
+                  </a>
+                </div>
+
+                <a class="course-aside-card__back" href="./cursos.html">
+                  ← Volver al catálogo de cursos
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <section class="course-related" aria-labelledby="related-heading">
+            <h2 id="related-heading">// OTROS CURSOS RELACIONADOS</h2>
+            <div class="course-related__links">
+              <a href="./curso-backend.html">Backend: Python, Django &amp; APIs →</a>
+              <a href="./curso-diseno-ia.html">Diseña con IA →</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

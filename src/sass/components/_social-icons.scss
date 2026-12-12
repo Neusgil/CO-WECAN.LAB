@@ -1,0 +1,85 @@
+@use "../abstracts/variables" as v;
+
+// ==============================
+// REDES SOCIALES (CIAN / NARANJA)
+// ==============================
+
+.social-links__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  a {
+    display: grid;
+    place-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid rgba(v.$color-cyan, 0.62);
+    border-radius: 10px;
+    background: rgba(v.$color-black, 0.78);
+
+    box-shadow: 0 0 8px rgba(v.$color-cyan, 0.16);
+
+    transition: border-color 0.25s ease, box-shadow 0.25s ease,
+      transform 0.25s ease;
+
+    &:hover {
+      border-color: v.$color-cyan;
+      box-shadow: 0 0 14px rgba(v.$color-cyan, 0.45);
+      transform: translateY(-2px);
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 3px;
+    }
+  }
+
+  li:nth-child(even) a {
+    border-color: rgba(v.$color-orange, 0.62);
+    box-shadow: 0 0 8px rgba(v.$color-orange, 0.16);
+
+    &:hover {
+      border-color: v.$color-orange;
+      box-shadow: 0 0 14px rgba(v.$color-orange, 0.45);
+    }
+  }
+
+  img {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+  }
+}
+
+.social-links--compact {
+  .social-links__list {
+    gap: 8px;
+
+    a {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+    }
+
+    img {
+      width: 16px;
+      height: 16px;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .social-links__list a {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

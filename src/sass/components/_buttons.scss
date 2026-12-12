@@ -1,0 +1,114 @@
+@use "../abstracts/variables" as v;
+
+// ==============================
+// SKIP LINK ACCESIBLE
+// ==============================
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+
+  padding: 10px 14px;
+  border-radius: 8px;
+
+  background-color: v.$color-yellow;
+  color: v.$color-black;
+
+  font-family: v.$font-secondary;
+  font-size: 13px;
+  font-weight: 700;
+
+  &:focus {
+    left: 12px;
+    top: 12px;
+    outline: 2px solid v.$color-white;
+    outline-offset: 2px;
+  }
+}
+
+// ==============================
+// BOTONES REUTILIZABLES
+// ==============================
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 12px 24px;
+  border-radius: 12px;
+
+  font-family: v.$font-secondary;
+  font-size: 14px;
+  line-height: 1.2;
+  text-decoration: none;
+  white-space: nowrap;
+
+  transition: background-color 0.25s ease, color 0.25s ease,
+    border-color 0.25s ease, box-shadow 0.25s ease, transform 0.25s ease;
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 3px;
+  }
+}
+
+.btn--primary {
+  background-color: v.$color-orange;
+  color: v.$color-black;
+  font-weight: 700;
+
+  &:hover {
+    background-color: #ff9433;
+    box-shadow: 0 0 18px rgba(v.$color-orange, 0.45);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--secondary {
+  border: 1px solid rgba(v.$color-cyan, 0.75);
+  background: transparent;
+  color: v.$color-cyan;
+  font-weight: 500;
+
+  &:hover {
+    border-color: v.$color-cyan;
+    background: rgba(v.$color-cyan, 0.12);
+    box-shadow: 0 0 14px rgba(v.$color-cyan, 0.28);
+    transform: translateY(-1px);
+  }
+}
+
+.btn--outline-orange {
+  border: 1px solid v.$color-orange;
+  background: transparent;
+  color: v.$color-orange;
+  font-weight: 600;
+
+  &:hover {
+    background-color: v.$color-orange;
+    color: v.$color-black;
+    box-shadow: 0 0 12px rgba(v.$color-orange, 0.45);
+  }
+}
+
+.btn--sm {
+  min-height: 36px;
+  padding: 7px 12px;
+  border-radius: 8px;
+  font-size: 12px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .btn {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

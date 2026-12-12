@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Cómo organizar una web multipágina con el patrón Sass 7-1, variables compartidas, mixins y carga moderna con @use."
+    />
+    <meta
+      property="og:title"
+      content="Arquitectura Sass 7-1: cómo escalar estilos sin duplicar código | Blog co-Wecan.lab"
+    />
+    <meta
+      property="og:description"
+      content="Guía práctica para estructurar parciales SCSS entre abstracts, base, layout, components y pages."
+    />
+    <meta property="og:type" content="article" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Arquitectura Sass 7-1 sin duplicar código | co-Wecan.lab</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Arquitectura Sass 7-1: cómo escalar estilos sin duplicar código",
+        "description": "Cómo organizar una web multipágina con el patrón Sass 7-1, variables compartidas, mixins y carga moderna con @use.",
+        "datePublished": "2026-11-15",
+        "inLanguage": "es",
+        "author": {
+          "@type": "Person",
+          "name": "Kenji Sato"
+        },
+        "publisher": {
+          "@type": "EducationalOrganization",
+          "name": "co-Wecan.lab"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="news-detail-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="news-detail-main">
+      <section class="news-detail" aria-labelledby="article-title">
+        <div class="news-detail__container">
+          <nav class="news-breadcrumb" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./blog.html">Blog</a></li>
+              <li aria-current="page">Arquitectura Sass 7-1</li>
+            </ol>
+          </nav>
+
+          <div class="news-detail__grid">
+            <article class="news-article">
+              <header class="news-article__header">
+                <div class="news-article__meta">
+                  <span class="news-article__tag">CSS &amp; Frontend</span>
+                  <span><time datetime="2026-11">Nov 2026</time> · 6 min lectura</span>
+                </div>
+
+                <h1 id="article-title" class="news-article__title">
+                  Arquitectura Sass 7-1: cómo escalar estilos sin duplicar
+                  código
+                </h1>
+
+                <p class="news-article__lead">
+                  Cuando una web crece más allá de una sola página, meter todo
+                  el CSS en un único archivo se vuelve inmanejable. El patrón
+                  Sass 7-1 separa responsabilidades para que cada cambio sea
+                  predecible.
+                </p>
+
+                <figure class="news-article__figure">
+                  <img
+                    src="./images/blog-sass.jpg"
+                    alt="Estación de desarrollo oscura con portátil mostrando editor de código y arquitectura modular"
+                    width="960"
+                    height="540"
+                  />
+                </figure>
+              </header>
+
+              <div class="news-article__content">
+                <h2>1. Qué va en cada carpeta del sistema 7-1</h2>
+                <p>
+                  En <code>abstracts/</code> se guardan únicamente tokens y
+                  herramientas que no generan CSS directo (variables de color,
+                  breakpoints y mixins). En <code>base/</code> van el reset y la
+                  tipografía; en <code>layout/</code>, cabecera, navegación y
+                  footer; en <code>components/</code>, tarjetas y botones
+                  reutilizables; y en <code>pages/</code>, las reglas exclusivas
+                  de cada vista.
+                </p>
+
+                <pre class="news-article__code"><code>// Uso modular moderno en parciales SCSS
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+.section-shell {
+  padding: 40px 20px;
+  background-color: v.$color-dark-navy;
+
+  @include m.desktop {
+    padding: 72px max(48px, calc((100% - 1280px) / 2));
+  }
+}</code></pre>
+
+                <h2>2. Por qué sustituir @import por @use</h2>
+                <p>
+                  El antiguo <code>@import</code> cargaba archivos varias veces
+                  y contaminaba el espacio global de nombres. Con
+                  <code>@use ... as v</code> cada parcial declara de forma
+                  explícita sus dependencias y evita colisiones de variables en
+                  proyectos grandes.
+                </p>
+
+                <h2>3. Componentes compartidos frente a reglas de página</h2>
+                <p>
+                  Si un botón o una tarjeta aparece en la Home y en Cursos, su
+                  aspecto base vive en <code>components/</code> y solo sus
+                  ajustes de rejilla van en <code>pages/</code>. Así modificas
+                  un radio o un estado <code>:hover</code> una sola vez.
+                </p>
+              </div>
+
+              <footer class="news-article__footer">
+                <div class="news-author">
+                  <img
+                    src="./images/teacher-4.jpg"
+                    alt="Retrato de Kenji Sato, docente de JavaScript y Rendimiento"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    class="news-author__avatar"
+                  />
+                  <div>
+                    <p class="news-author__name">Kenji Sato</p>
+                    <p class="news-author__role">
+                      JavaScript, Rendimiento &amp; Testing ·
+                      <a href="./quienes-somos.html#team-title">Equipo docente</a>
+                    </p>
+                  </div>
+                </div>
+
+                <a class="news-article__back" href="./blog.html">
+                  ← Volver al blog
+                </a>
+              </footer>
+            </article>
+
+            <aside class="news-detail__aside" aria-label="Resumen y curso relacionado">
+              <div class="news-aside-card">
+                <p class="news-aside-card__kicker">// PUNTOS CLAVE</p>
+                <h2>Resumen rápido</h2>
+                <ul class="news-aside-card__list">
+                  <li>Centraliza colores y breakpoints en <code>_variables.scss</code>.</li>
+                  <li>Reutiliza botones, cabeceras y tarjetas en <code>components/</code>.</li>
+                  <li>Evita sobrescribir estilos globales desde vistas concretas.</li>
+                </ul>
+              </div>
+
+              <div class="news-aside-card news-aside-card--cta">
+                <p class="news-aside-card__kicker news-aside-card__kicker--orange">
+                  // CURSO RELACIONADO
+                </p>
+                <h2>Frontend Moderno: HTML5, Sass &amp; JS</h2>
+                <p>
+                  Aprende a estructurar hojas de estilo profesionales y compilar
+                  multipágina con Vite paso a paso.
+                </p>
+                <a class="btn btn--primary" href="./curso-frontend.html">
+                  Ver curso →
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <section class="news-related" aria-labelledby="more-news-heading">
+            <h2 id="more-news-heading">// SEGUIR LEYENDO</h2>
+            <div class="news-related__links">
+              <a href="./noticia-chrome.html">
+                Chrome 154 incorpora nuevas funciones para CSS y diseño web →
+              </a>
+              <a href="./noticia-seguridad-django.html">
+                Buenas prácticas de seguridad al diseñar tu primera API con Django →
+              </a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

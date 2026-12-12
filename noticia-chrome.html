@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Novedades de CSS moderno, diseño responsive fluido sin JavaScript innecesario y depuración de layouts en Chrome 154."
+    />
+    <meta
+      property="og:title"
+      content="Chrome 154 incorpora nuevas funciones para CSS y diseño web | Blog co-Wecan.lab"
+    />
+    <meta
+      property="og:description"
+      content="Cómo aprovechar las mejoras modernas de CSS para mejorar el rendimiento, la estabilidad visual y la mantenibilidad."
+    />
+    <meta property="og:type" content="article" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Chrome 154: novedades CSS y diseño web | co-Wecan.lab</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BlogPosting",
+        "headline": "Chrome 154 incorpora nuevas funciones para CSS y diseño web",
+        "description": "Novedades de CSS moderno, diseño responsive fluido sin JavaScript innecesario y depuración de layouts en Chrome 154.",
+        "datePublished": "2026-12-01",
+        "inLanguage": "es",
+        "author": {
+          "@type": "Person",
+          "name": "Laura Méndez"
+        },
+        "publisher": {
+          "@type": "EducationalOrganization",
+          "name": "co-Wecan.lab"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="news-detail-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="news-detail-main">
+      <section class="news-detail" aria-labelledby="article-title">
+        <div class="news-detail__container">
+          <nav class="news-breadcrumb" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./blog.html">Blog</a></li>
+              <li aria-current="page">Chrome 154 y CSS moderno</li>
+            </ol>
+          </nav>
+
+          <div class="news-detail__grid">
+            <article class="news-article">
+              <header class="news-article__header">
+                <div class="news-article__meta">
+                  <span class="news-article__tag">CSS &amp; Frontend</span>
+                  <span><time datetime="2026-12">Dic 2026</time> · 4 min lectura</span>
+                </div>
+
+                <h1 id="article-title" class="news-article__title">
+                  Chrome 154 incorpora nuevas funciones para CSS y diseño web
+                </h1>
+
+                <p class="news-article__lead">
+                  Cada iteración del motor de renderizado acerca el CSS nativo a
+                  lo que antes exigía librerías o cálculos en JavaScript. Repasamos
+                  cómo aprovechar estos avances sin perder compatibilidad ni
+                  estabilidad visual.
+                </p>
+
+                <figure class="news-article__figure">
+                  <img
+                    src="./images/blog-chrome.jpg"
+                    alt="Emblema de Google Chrome sobre fondo azul oscuro representando las novedades del navegador para CSS"
+                    width="960"
+                    height="540"
+                  />
+                </figure>
+              </header>
+
+              <div class="news-article__content">
+                <h2>1. Menos JavaScript para resolver maquetación</h2>
+                <p>
+                  Combinar unidades fluidas como <code>clamp()</code> y
+                  <code>dvh</code> con cuadrículas intrínsecas reduce código
+                  innecesario de redimensionado y evita parpadeos en móviles
+                  cuando aparece o desaparece la barra del navegador.
+                </p>
+
+                <pre class="news-article__code"><code>/* Ejemplo de rejilla adaptable sin media queries extra */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: clamp(16px, 2.5vw, 32px);
+}</code></pre>
+
+                <h2>2. Depuración visual de cuadrículas y contraste</h2>
+                <p>
+                  Las herramientas de inspección de CSS facilitan detectar
+                  desbordamientos ocultos, revisar el orden real de tabulación y
+                  comprobar ratios de contraste directamente sobre componentes
+                  con fondos oscuros o translúcidos.
+                </p>
+
+                <h2>3. Rendimiento y estabilidad visual</h2>
+                <p>
+                  Reservar las dimensiones de imágenes con <code>width</code>,
+                  <code>height</code> y <code>aspect-ratio</code> sigue siendo
+                  esencial para mantener el CLS en cero mientras el navegador
+                  aplica renderizado progresivo.
+                </p>
+              </div>
+
+              <footer class="news-article__footer">
+                <div class="news-author">
+                  <img
+                    src="./images/teacher-1.jpg"
+                    alt="Retrato de Laura Méndez, Dirección Académica y Frontend"
+                    width="56"
+                    height="56"
+                    loading="lazy"
+                    class="news-author__avatar"
+                  />
+                  <div>
+                    <p class="news-author__name">Laura Méndez</p>
+                    <p class="news-author__role">
+                      Dirección Académica &amp; Frontend ·
+                      <a href="./quienes-somos.html#team-title">Equipo docente</a>
+                    </p>
+                  </div>
+                </div>
+
+                <a class="news-article__back" href="./blog.html">
+                  ← Volver al blog
+                </a>
+              </footer>
+            </article>
+
+            <aside class="news-detail__aside" aria-label="Resumen y curso relacionado">
+              <div class="news-aside-card">
+                <p class="news-aside-card__kicker">// PUNTOS CLAVE</p>
+                <h2>Resumen rápido</h2>
+                <ul class="news-aside-card__list">
+                  <li>Prioriza CSS nativo antes de añadir listeners en JS.</li>
+                  <li>Usa <code>dvh</code> y <code>clamp()</code> para evitar saltos de pantalla.</li>
+                  <li>Valida desbordamientos desde 320 px hasta 1920 px.</li>
+                </ul>
+              </div>
+
+              <div class="news-aside-card news-aside-card--cta">
+                <p class="news-aside-card__kicker news-aside-card__kicker--orange">
+                  // CURSO RELACIONADO
+                </p>
+                <h2>Frontend Moderno: HTML5, Sass &amp; JS</h2>
+                <p>
+                  Domina maquetación responsive, CSS Grid/Flexbox y arquitectura
+                  Sass 7-1 desde cero en 10 semanas.
+                </p>
+                <a class="btn btn--primary" href="./curso-frontend.html">
+                  Ver curso →
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <section class="news-related" aria-labelledby="more-news-heading">
+            <h2 id="more-news-heading">// SEGUIR LEYENDO</h2>
+            <div class="news-related__links">
+              <a href="./noticia-sass-arquitectura.html">
+                Arquitectura Sass 7-1: cómo escalar estilos sin duplicar código →
+              </a>
+              <a href="./noticia-antigravity.html">
+                Google Antigravity incorpora nuevas herramientas de automatización →
+              </a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Curso Backend (Python, Django y APIs) de co-Wecan.lab. Aprende arquitectura servidor, bases de datos relacionales, autenticación segura y APIs REST."
+    />
+    <meta
+      property="og:title"
+      content="Backend: Python, Django & APIs | co-Wecan.lab"
+    />
+    <meta
+      property="og:description"
+      content="Programa práctico de 10 semanas para diseñar servidores robustos, modelos de datos y servicios API REST con Python y Django."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Backend (Python, Django &amp; APIs) | Cursos — co-Wecan.lab</title>
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Course",
+        "name": "Backend: Python, Django & APIs",
+        "description": "Aprende arquitectura servidor, bases de datos relacionales SQL, autenticación segura y APIs REST con Python y Django.",
+        "inLanguage": "es",
+        "provider": {
+          "@type": "EducationalOrganization",
+          "name": "co-Wecan.lab"
+        },
+        "hasCourseInstance": {
+          "@type": "CourseInstance",
+          "courseMode": "online"
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "420",
+          "priceCurrency": "EUR"
+        }
+      }
+    </script>
+  </head>
+
+  <body class="course-detail-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="course-detail-main">
+      <section class="course-detail" aria-labelledby="course-detail-title">
+        <div class="course-detail__container">
+          <nav class="course-breadcrumb" aria-label="Ruta de navegación">
+            <ol>
+              <li><a href="./home.html">Home</a></li>
+              <li><a href="./cursos.html">Cursos</a></li>
+              <li aria-current="page">Backend Python &amp; Django</li>
+            </ol>
+          </nav>
+
+          <header class="course-detail__hero">
+            <div class="course-detail__hero-top">
+              <div class="course-detail__icon-box">
+                <img
+                  src="./icons/backend-icon.svg"
+                  alt=""
+                  width="34"
+                  height="34"
+                  class="course-detail__icon"
+                />
+              </div>
+
+              <div class="course-detail__badges">
+                <span class="course-card__tag">Backend · Full Stack</span>
+                <span class="course-detail__level">Nivel: Intermedio</span>
+              </div>
+            </div>
+
+            <h1 id="course-detail-title" class="course-detail__title">
+              Backend: <span>Python, Django &amp; APIs</span>
+            </h1>
+
+            <p class="course-detail__lead">
+              Da el salto al desarrollo del lado del servidor: modela bases de
+              datos relacionales, implementa autenticación segura, gestiona
+              paneles de administración con Django y construye APIs REST limpias.
+            </p>
+
+            <dl class="course-detail__stats">
+              <div>
+                <dt>Duración</dt>
+                <dd>10 semanas</dd>
+              </div>
+              <div>
+                <dt>Modalidad</dt>
+                <dd>Online en directo + laboratorio</dd>
+              </div>
+              <div>
+                <dt>Dedicación</dt>
+                <dd>8 h / semana</dd>
+              </div>
+              <div>
+                <dt>Proyecto final</dt>
+                <dd>Plataforma web con panel y API REST</dd>
+              </div>
+            </dl>
+          </header>
+
+          <div class="course-detail__grid">
+            <div class="course-detail__content">
+              <section class="course-detail__block" aria-labelledby="learn-heading">
+                <h2 id="learn-heading">// LO QUE APRENDERÁS</h2>
+                <ul class="course-checklist">
+                  <li>
+                    Dominar los fundamentos de Python orientados a aplicaciones
+                    web mantenibles y entornos virtuales reproducibles.
+                  </li>
+                  <li>
+                    Diseñar modelos, migraciones y consultas optimizadas sobre
+                    SQL y PostgreSQL mediante el ORM de Django.
+                  </li>
+                  <li>
+                    Implementar registro de usuarios, permisos, validación de
+                    formularios y protección frente a CSRF/XSS.
+                  </li>
+                  <li>
+                    Exponer endpoints REST documentados, con códigos HTTP
+                    correctos, paginación y pruebas automáticas.
+                  </li>
+                </ul>
+              </section>
+
+              <section class="course-detail__block" aria-labelledby="syllabus-heading">
+                <h2 id="syllabus-heading">// TEMARIO POR MÓDULOS</h2>
+                <ol class="syllabus-list">
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion" open>
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">01</span>
+                        <span class="syllabus-accordion__title">Python moderno y arquitectura web HTTP</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Estructuras de datos, programación orientada a objetos,
+                        entornos virtuales, peticiones HTTP y ciclo cliente-servidor.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">02</span>
+                        <span class="syllabus-accordion__title">Django, plantillas y bases de datos relacionales</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Arquitectura MVT, modelado de relaciones, migraciones SQL
+                        y personalización del panel de administración.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">03</span>
+                        <span class="syllabus-accordion__title">Autenticación, roles y seguridad en servidor</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Gestión segura de sesiones y contraseñas, control de
+                        acceso, variables de entorno y validación de entradas.
+                      </p>
+                    </details>
+                  </li>
+                  <li class="syllabus-item">
+                    <details class="syllabus-accordion">
+                      <summary class="syllabus-accordion__summary">
+                        <span class="syllabus-item__num">04</span>
+                        <span class="syllabus-accordion__title">Diseño de APIs REST y testing</span>
+                        <span class="syllabus-accordion__chevron" aria-hidden="true">▾</span>
+                      </summary>
+                      <p class="syllabus-accordion__body">
+                        Serialización de recursos, endpoints CRUD, manejo de
+                        errores y tests unitarios y de integración.
+                      </p>
+                    </details>
+                  </li>
+                </ol>
+              </section>
+
+              <section class="course-outcome" aria-label="Proyecto práctico y docente">
+                <article class="course-outcome__card course-outcome__card--project">
+                  <p class="course-outcome__kicker">// PROYECTO QUE CONSTRUIRÁS</p>
+                  <h3>Plataforma web con panel Django y API REST</h3>
+                  <p>
+                    Desarrollarás un backend modular con base de datos SQL,
+                    gestión de usuarios por roles, pruebas automáticas y API REST.
+                  </p>
+                </article>
+
+                <article class="course-outcome__card course-outcome__card--mentor">
+                  <img
+                    src="./images/teacher-2.jpg"
+                    alt="Carlos Navarro, docente de Arquitectura Full Stack y Backend"
+                    width="72"
+                    height="72"
+                    loading="lazy"
+                    class="course-outcome__avatar"
+                  />
+                  <div>
+                    <p class="course-outcome__kicker">// DOCENTE DEL PROGRAMA</p>
+                    <h3>Carlos Navarro</h3>
+                    <p>Arquitectura Full Stack &amp; Backend</p>
+                    <a class="course-outcome__link" href="./quienes-somos.html#team-title">
+                      Ver equipo docente →
+                    </a>
+                  </div>
+                </article>
+              </section>
+            </div>
+
+            <aside class="course-detail__aside" aria-label="Resumen e inscripción">
+              <div class="course-aside-card">
+                <p class="course-aside-card__eyebrow">// FICHA DEL PROGRAMA</p>
+                <h2 class="course-aside-card__title">Información clave</h2>
+
+                <div class="course-aside-card__price">
+                  <span class="course-aside-card__price-value">420 €</span>
+                  <span class="course-aside-card__price-note">Acceso completo · 10 semanas online</span>
+                </div>
+
+                <div class="course-aside-card__group">
+                  <h3>Requisitos previos</h3>
+                  <p>
+                    Base de HTML y nociones previas de programación (variables,
+                    funciones y condicionales).
+                  </p>
+                </div>
+
+                <div class="course-aside-card__group">
+                  <h3>Herramientas</h3>
+                  <p>Python, Django, PostgreSQL/SQLite, Git y pruebas de API.</p>
+                </div>
+
+                <div class="course-aside-card__actions">
+                  <a class="btn btn--primary" href="./registro.html?curso=backend">
+                    Solicitar plaza →
+                  </a>
+                  <a class="btn btn--secondary" href="./contacto.html">
+                    Consultar dudas
+                  </a>
+                </div>
+
+                <a class="course-aside-card__back" href="./cursos.html">
+                  ← Volver al catálogo de cursos
+                </a>
+              </div>
+            </aside>
+          </div>
+
+          <section class="course-related" aria-labelledby="related-heading">
+            <h2 id="related-heading">// OTROS CURSOS RELACIONADOS</h2>
+            <div class="course-related__links">
+              <a href="./curso-frontend.html">Frontend Moderno (HTML5, Sass &amp; JS) →</a>
+              <a href="./curso-antigravity.html">IA Google Antigravity →</a>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

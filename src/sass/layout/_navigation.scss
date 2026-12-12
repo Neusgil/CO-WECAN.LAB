@@ -1,0 +1,141 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// NAVEGACIÓN — MOBILE FIRST
+// ==============================
+
+.academy-nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 25;
+
+  width: 100%;
+  padding: 20px 16px;
+
+  background-color: v.$color-dark-navy;
+  border-bottom: 1px solid rgba(v.$color-cyan, 0.4);
+  box-shadow: 0 18px 36px rgba(v.$color-black, 0.8);
+
+  font-family: v.$font-secondary;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.academy-nav__list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+
+  a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    min-height: 40px;
+    padding: 6px 8px;
+    border-radius: 8px;
+
+    color: #e4eff1;
+    font-size: 15px;
+    text-decoration: none;
+
+    transition: color 0.2s ease, background-color 0.2s ease;
+
+    &:hover {
+      color: v.$color-orange;
+      background-color: rgba(v.$color-white, 0.04);
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+
+    &[aria-current="page"] {
+      color: v.$color-cyan;
+      font-weight: 700;
+      background-color: rgba(v.$color-cyan, 0.08);
+    }
+  }
+}
+
+.academy-nav__badge {
+  padding: 2px 8px;
+  border-radius: 6px;
+  background-color: rgba(v.$color-cyan, 0.16);
+  color: v.$color-cyan;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+// ==============================
+// TABLET
+// ==============================
+
+@include m.tablet {
+  .academy-nav {
+    padding: 24px 32px;
+  }
+
+  .academy-nav__list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 24px;
+  }
+}
+
+// ==============================
+// DESKTOP
+// ==============================
+
+@include m.desktop {
+  .academy-nav,
+  .academy-nav[hidden] {
+    display: block;
+    position: static;
+    order: 2;
+    width: auto;
+    margin-left: auto;
+
+    padding: 0;
+    border-bottom: 0;
+    background-color: transparent;
+    box-shadow: none;
+  }
+
+  .academy-nav__list {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: clamp(14px, 1.5vw, 24px);
+
+    a {
+      min-height: 36px;
+      padding: 6px 4px;
+      font-size: 13px;
+      white-space: nowrap;
+
+      &:hover {
+        background-color: transparent;
+      }
+
+      &[aria-current="page"] {
+        background-color: transparent;
+      }
+    }
+  }
+
+  .academy-nav__badge {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .academy-nav__list a {
+    transition: none;
+  }
+}

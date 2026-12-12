@@ -1,0 +1,147 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// FOOTER COMÚN DE LA ACADEMIA
+// ==============================
+
+.site-footer {
+  width: 100%;
+  margin-top: auto;
+  padding: 28px 20px 24px;
+
+  border-top: 1px solid rgba(v.$color-white, 0.12);
+  background-color: v.$color-black;
+
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+
+  font-family: v.$font-secondary;
+}
+
+.site-footer__top {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.site-footer__nav {
+  width: 100%;
+}
+
+.site-footer__links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 32px;
+    padding: 2px 0;
+    border-radius: 4px;
+
+    font-size: 13px;
+    color: #d4e8eb;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: v.$color-orange;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.site-footer__bottom {
+  padding-top: 16px;
+  border-top: 1px solid rgba(v.$color-white, 0.1);
+
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+
+  font-size: 12px;
+  color: #b7c8ca;
+
+  a {
+    color: v.$color-yellow;
+    padding: 4px 2px;
+    border-radius: 4px;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: v.$color-orange;
+      text-decoration: underline;
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 2px;
+    }
+  }
+}
+
+@include m.tablet {
+  .site-footer {
+    padding: 32px 32px 24px;
+  }
+
+  .site-footer__top {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .site-footer__links {
+    grid-template-columns: repeat(3, auto);
+    justify-content: flex-start;
+    gap: 12px 28px;
+  }
+}
+
+@include m.desktop {
+  .site-footer {
+    padding: 44px max(48px, calc((100% - 1280px) / 2)) 36px;
+    gap: 24px;
+
+    .logo--sm {
+      gap: 10px;
+
+      .logo__symbol {
+        font-size: 24px;
+        letter-spacing: -3px;
+      }
+
+      .logo__slash {
+        font-size: 26px;
+      }
+
+      .logo__name {
+        font-size: 17px;
+      }
+    }
+  }
+
+  .site-footer__links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-footer__links a,
+  .site-footer__bottom a {
+    transition: none;
+  }
+}

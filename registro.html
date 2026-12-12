@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, follow" />
+
+    <meta
+      name="description"
+      content="Registro de alumnos en co-Wecan.lab. Crea tu perfil, selecciona 1, 2, 3 o todos los cursos online y calcula el importe total de tu matrícula."
+    />
+    <meta
+      property="og:title"
+      content="Registro | co-Wecan.lab — Academia de Desarrollo Web"
+    />
+    <meta
+      property="og:description"
+      content="Formulario de alta para alumnos de la academia online co-Wecan.lab."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Registro | co-Wecan.lab — Academia de Desarrollo Web</title>
+  </head>
+
+  <body class="register-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li>
+            <a href="./registro.html" aria-current="page">
+              <span>Registro</span>
+              <span class="academy-nav__badge">Actual</span>
+            </a>
+          </li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="register-main">
+      <section class="register-section" aria-labelledby="register-title">
+        <div class="register-layout">
+          <div class="register-info">
+            <p class="register-info__badge">
+              <span class="register-info__badge-dot" aria-hidden="true"></span>
+              <span>Alta de alumno · Academia 100 % online</span>
+            </p>
+
+            <h1 id="register-title" class="register-info__title">
+              Crea tu perfil en
+              <span class="register-info__cyan">co-Wecan</span><span class="register-info__orange">.lab</span>
+            </h1>
+
+            <p class="register-info__lead">
+              Completa tus datos y elige libremente en qué cursos quieres darte
+              de alta: uno, varios o los cuatro programas disponibles. Tendrás
+              acceso exclusivamente a los cursos en los que formalices tu alta.
+            </p>
+
+            <div class="register-info__card">
+              <p class="register-info__kicker">// MATRÍCULA FLEXIBLE</p>
+              <ul>
+                <li>Elige 1, 2, 3 o los 4 cursos según tu ritmo</li>
+                <li>Cálculo automático de la suma total al momento</li>
+                <li>Entorno online colaborativo con soporte docente</li>
+              </ul>
+              <p class="register-info__login-link">
+                ¿Ya tienes cuenta?
+                <a href="./login.html">Inicia sesión aquí →</a>
+              </p>
+            </div>
+          </div>
+
+          <div class="form-window form-window--cyan">
+            <div class="form-window__top">
+              <div class="form-window__dots" aria-hidden="true">
+                <span></span>
+                <span></span>
+                <span></span>
+              </div>
+              <span class="form-window__label">registro_alumno.html</span>
+            </div>
+
+            <form
+              id="register-form"
+              class="academy-form academy-form--grid"
+              novalidate
+            >
+              <div class="form-field form-field--full">
+                <label class="form-label" for="reg-name">
+                  Nombre completo <span class="form-required">*</span>
+                </label>
+                <input
+                  id="reg-name"
+                  name="fullName"
+                  type="text"
+                  class="form-input"
+                  placeholder="Ej. Laura Méndez"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="reg-birthdate">
+                  Fecha de nacimiento <span class="form-required">*</span>
+                </label>
+                <input
+                  id="reg-birthdate"
+                  name="birthDate"
+                  type="date"
+                  class="form-input"
+                  required
+                />
+              </div>
+
+              <div class="form-field">
+                <label class="form-label" for="reg-email">
+                  Email <span class="form-required">*</span>
+                </label>
+                <input
+                  id="reg-email"
+                  name="email"
+                  type="email"
+                  class="form-input"
+                  placeholder="tu@correo.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="reg-address">
+                  Dirección
+                </label>
+                <input
+                  id="reg-address"
+                  name="address"
+                  type="text"
+                  class="form-input"
+                  placeholder="Calle, número, código postal y ciudad"
+                  autocomplete="street-address"
+                />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="reg-website">
+                  Página web <span class="form-optional">(opcional)</span>
+                </label>
+                <input
+                  id="reg-website"
+                  name="website"
+                  type="url"
+                  class="form-input"
+                  placeholder="https://tuweb.com"
+                  autocomplete="url"
+                />
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="reg-photo">
+                  Foto de perfil
+                </label>
+                <div class="form-file">
+                  <input
+                    id="reg-photo"
+                    name="photo"
+                    type="file"
+                    accept="image/*"
+                    class="form-file__input"
+                  />
+                  <span class="form-file__text" data-file-label>
+                    Ningún archivo seleccionado (.jpg, .png, .webp)
+                  </span>
+                  <span class="form-file__button" aria-hidden="true">
+                    Seleccionar foto
+                  </span>
+                </div>
+              </div>
+
+              <div class="form-field form-field--full">
+                <label class="form-label" for="reg-bio">
+                  Biografía
+                </label>
+                <textarea
+                  id="reg-bio"
+                  name="bio"
+                  rows="3"
+                  class="form-textarea"
+                  placeholder="Cuéntanos brevemente tu nivel actual o qué te gustaría aprender..."
+                ></textarea>
+              </div>
+
+              <fieldset class="course-picker form-field--full">
+                <div class="course-picker__header">
+                  <legend class="course-picker__legend">
+                    Cursos en los que te das de alta <span class="form-required">*</span>
+                  </legend>
+                  <button
+                    type="button"
+                    class="course-picker__toggle-all"
+                    data-select-all-courses
+                  >
+                    Seleccionar los 4
+                  </button>
+                </div>
+
+                <div class="course-picker__list">
+                  <label class="course-picker__item">
+                    <input
+                      type="checkbox"
+                      name="courses"
+                      value="diseno"
+                      data-course-name="Diseña con IA"
+                      data-price="190"
+                    />
+                    <span class="course-picker__info">
+                      <strong>Diseña con IA</strong>
+                      <span>UX/UI + IA · 5 semanas</span>
+                    </span>
+                    <span class="course-picker__price">190 €</span>
+                  </label>
+
+                  <label class="course-picker__item">
+                    <input
+                      type="checkbox"
+                      name="courses"
+                      value="antigravity"
+                      data-course-name="IA Google Antigravity"
+                      data-price="240"
+                    />
+                    <span class="course-picker__info">
+                      <strong>IA Google Antigravity</strong>
+                      <span>Agentes IA · 6 semanas</span>
+                    </span>
+                    <span class="course-picker__price">240 €</span>
+                  </label>
+
+                  <label class="course-picker__item">
+                    <input
+                      type="checkbox"
+                      name="courses"
+                      value="frontend"
+                      data-course-name="Frontend Moderno (HTML5, Sass &amp; JS)"
+                      data-price="390"
+                    />
+                    <span class="course-picker__info">
+                      <strong>Frontend Moderno (HTML5, Sass &amp; JS)</strong>
+                      <span>Desde cero · 10 semanas</span>
+                    </span>
+                    <span class="course-picker__price">390 €</span>
+                  </label>
+
+                  <label class="course-picker__item">
+                    <input
+                      type="checkbox"
+                      name="courses"
+                      value="backend"
+                      data-course-name="Backend (Python, Django &amp; APIs)"
+                      data-price="420"
+                    />
+                    <span class="course-picker__info">
+                      <strong>Backend (Python, Django &amp; APIs)</strong>
+                      <span>Intermedio · 10 semanas</span>
+                    </span>
+                    <span class="course-picker__price">420 €</span>
+                  </label>
+                </div>
+
+                <div class="course-picker__summary" aria-live="polite">
+                  <span data-courses-count>0 cursos seleccionados</span>
+                  <strong data-courses-total>Total: 0 €</strong>
+                </div>
+              </fieldset>
+
+              <div class="form-field form-field--full">
+                <label class="form-check">
+                  <input
+                    id="reg-legal"
+                    name="acceptLegal"
+                    type="checkbox"
+                    required
+                  />
+                  <span>
+                    He leído y acepto el
+                    <a href="./aviso-legal.html">Aviso legal</a> y el carácter
+                    académico de demostración de este formulario.
+                  </span>
+                </label>
+              </div>
+
+              <p class="form-notice form-field--full">
+                Simulación frontend (Fase 1): este formulario valida el formato y
+                calcula el importe en el navegador; no envía ni almacena datos ni
+                permisos reales en servidor.
+              </p>
+
+              <div
+                id="register-feedback"
+                class="form-feedback form-field--full"
+                aria-live="polite"
+                hidden
+              ></div>
+
+              <div class="form-field form-field--full">
+                <button type="submit" class="btn btn--primary form-submit">
+                  Completar registro →
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+    <script type="module" src="/src/js/forms-demo.js"></script>
+  </body>
+</html>

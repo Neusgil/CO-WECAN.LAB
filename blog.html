@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Blog técnico de co-Wecan.lab: artículos sobre desarrollo frontend, CSS moderno, Sass 7-1, seguridad en Django e inteligencia artificial aplicada."
+    />
+    <meta
+      property="og:title"
+      content="Blog | co-Wecan.lab — Actualidad, Guías Web e IA"
+    />
+    <meta
+      property="og:description"
+      content="Guías prácticas y actualidad sobre desarrollo web moderno redactadas por nuestro equipo docente."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Blog | co-Wecan.lab — Actualidad, Guías Web e IA</title>
+  </head>
+
+  <body class="blog-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li>
+            <a href="./blog.html" aria-current="page">
+              <span>Blog</span>
+              <span class="academy-nav__badge">Actual</span>
+            </a>
+          </li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="blog-main">
+      <section class="blog-section" aria-labelledby="blog-page-title">
+        <div class="blog-section__container">
+          <header class="blog-hero">
+            <p class="blog-hero__badge">
+              <span class="blog-hero__badge-dot" aria-hidden="true"></span>
+              <span>Blog técnico · Guías y actualidad</span>
+            </p>
+
+            <h1 id="blog-page-title" class="blog-hero__title">
+              Actualidad sobre
+              <span class="blog-hero__accent-cyan">código</span>,
+              <span class="blog-hero__accent-green">arquitectura</span> e
+              <span class="blog-hero__accent-orange">IA aplicada</span>.
+            </h1>
+
+            <p class="blog-hero__description">
+              Artículos redactados por el equipo docente sobre buenas prácticas
+              frontend, seguridad en servidor, diseño adaptable y desarrollo
+              asistido por inteligencia artificial.
+            </p>
+          </header>
+
+          <div
+            class="blog-filters"
+            role="group"
+            aria-label="Filtrar artículos por categoría"
+          >
+            <button
+              type="button"
+              class="blog-filter is-active"
+              data-blog-filter="all"
+              aria-pressed="true"
+            >
+              Todos (4)
+            </button>
+            <button
+              type="button"
+              class="blog-filter"
+              data-blog-filter="ia"
+              aria-pressed="false"
+            >
+              IA &amp; Automatización
+            </button>
+            <button
+              type="button"
+              class="blog-filter"
+              data-blog-filter="frontend"
+              aria-pressed="false"
+            >
+              CSS &amp; Frontend
+            </button>
+            <button
+              type="button"
+              class="blog-filter"
+              data-blog-filter="backend"
+              aria-pressed="false"
+            >
+              Backend &amp; Seguridad
+            </button>
+          </div>
+
+          <p class="blog-filters__status" aria-live="polite">
+            Mostrando los 4 artículos publicados
+          </p>
+
+          <div class="blog-grid">
+            <article
+              class="blog-card blog-card--featured blog-card--cyan"
+              data-category="ia"
+            >
+              <div class="blog-card__media">
+                <img
+                  src="./images/blog-antigravity.jpg"
+                  alt="Manos robóticas iluminadas en cian y naranja tecleando sobre un portátil, simbolizando la automatización con agentes de IA"
+                  width="960"
+                  height="571"
+                  class="blog-card__img"
+                />
+              </div>
+
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__tag">IA &amp; Automatización</span>
+                  <span class="blog-card__date">
+                    <time datetime="2026-12">Dic 2026</time> · 5 min lectura
+                  </span>
+                </div>
+
+                <h2 class="blog-card__title">
+                  Google Antigravity incorpora nuevas herramientas de
+                  automatización
+                </h2>
+
+                <p class="blog-card__excerpt">
+                  Cómo integrar flujos con agentes manteniendo reglas de
+                  arquitectura, verificación visual en navegador y control humano
+                  sobre cada cambio en el código.
+                </p>
+
+                <div class="blog-card__footer">
+                  <span class="blog-card__author">
+                    Por <strong>Elena Rojas</strong>
+                  </span>
+                  <a class="blog-card__link" href="./noticia-antigravity.html">
+                    <span>Leer artículo</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="blog-card blog-card--orange" data-category="frontend">
+              <div class="blog-card__media">
+                <img
+                  src="./images/blog-chrome.jpg"
+                  alt="Emblema de Google Chrome sobre fondo azul oscuro representando las novedades del navegador para CSS"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  class="blog-card__img"
+                />
+              </div>
+
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__tag">CSS &amp; Frontend</span>
+                  <span class="blog-card__date">
+                    <time datetime="2026-12">Dic 2026</time> · 4 min lectura
+                  </span>
+                </div>
+
+                <h2 class="blog-card__title">
+                  Chrome 154 incorpora nuevas funciones para CSS y diseño web
+                </h2>
+
+                <p class="blog-card__excerpt">
+                  Repaso práctico a las mejoras de CSS moderno, diseño adaptable
+                  sin JavaScript innecesario y depuración de cuadrículas.
+                </p>
+
+                <div class="blog-card__footer">
+                  <span class="blog-card__author">
+                    Por <strong>Laura Méndez</strong>
+                  </span>
+                  <a class="blog-card__link" href="./noticia-chrome.html">
+                    <span>Leer artículo</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="blog-card blog-card--green" data-category="frontend">
+              <div class="blog-card__media">
+                <img
+                  src="./images/blog-sass.jpg"
+                  alt="Estación de desarrollo oscura con portátil mostrando editor de código y arquitectura modular"
+                  width="960"
+                  height="540"
+                  loading="lazy"
+                  class="blog-card__img"
+                />
+              </div>
+
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__tag">CSS &amp; Frontend</span>
+                  <span class="blog-card__date">
+                    <time datetime="2026-11">Nov 2026</time> · 6 min lectura
+                  </span>
+                </div>
+
+                <h2 class="blog-card__title">
+                  Arquitectura Sass 7-1: cómo escalar estilos sin duplicar código
+                </h2>
+
+                <p class="blog-card__excerpt">
+                  Organización clara entre abstracts, base, layout, components y
+                  pages con <code>@use</code> moderno para proyectos multipágina.
+                </p>
+
+                <div class="blog-card__footer">
+                  <span class="blog-card__author">
+                    Por <strong>Kenji Sato</strong>
+                  </span>
+                  <a
+                    class="blog-card__link"
+                    href="./noticia-sass-arquitectura.html"
+                  >
+                    <span>Leer artículo</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+
+            <article class="blog-card blog-card--cyan" data-category="backend">
+              <div class="blog-card__media">
+                <img
+                  src="./images/blog-django.jpg"
+                  alt="Panel oscuro de administración de Django mostrando gestión de usuarios, grupos, publicaciones y etiquetas"
+                  width="960"
+                  height="355"
+                  loading="lazy"
+                  class="blog-card__img blog-card__img--top"
+                />
+              </div>
+
+              <div class="blog-card__body">
+                <div class="blog-card__meta">
+                  <span class="blog-card__tag">Backend &amp; Seguridad</span>
+                  <span class="blog-card__date">
+                    <time datetime="2026-11">Nov 2026</time> · 7 min lectura
+                  </span>
+                </div>
+
+                <h2 class="blog-card__title">
+                  Buenas prácticas de seguridad al diseñar tu primera API con
+                  Django
+                </h2>
+
+                <p class="blog-card__excerpt">
+                  Validación de entradas en servidor, control de permisos por
+                  roles y protección frente a CSRF y XSS en aplicaciones reales.
+                </p>
+
+                <div class="blog-card__footer">
+                  <span class="blog-card__author">
+                    Por <strong>Carlos Navarro</strong>
+                  </span>
+                  <a
+                    class="blog-card__link"
+                    href="./noticia-seguridad-django.html"
+                  >
+                    <span>Leer artículo</span>
+                    <span aria-hidden="true">→</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+    <script type="module" src="/src/js/blog-filters.js"></script>
+  </body>
+</html>

@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="Explora los cursos de desarrollo web, diseño con IA, Frontend (HTML5, Sass y JavaScript) y Backend (Python y Django) de la academia co-Wecan.lab."
+    />
+    <meta
+      property="og:title"
+      content="Cursos | co-Wecan.lab — Academia de Desarrollo Web"
+    />
+    <meta
+      property="og:description"
+      content="Formación práctica en IA aplicada, UX/UI, desarrollo Frontend moderno y arquitectura Backend con proyectos reales."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/academy.scss" />
+
+    <title>Cursos | co-Wecan.lab — Academia de Desarrollo Web</title>
+  </head>
+
+  <body class="courses-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="site-header">
+      <a
+        class="logo logo--stacked"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Portada"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__text">
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+
+          <span class="logo__subtitle">ACADEMIA DE DESARROLLO WEB</span>
+        </span>
+      </a>
+
+      <div class="site-header__controls">
+        <a class="btn btn--outline-orange btn--sm" href="./registro.html">
+          Empieza ya
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="academy-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="academy-navigation"
+        class="academy-nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="academy-nav__list">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li>
+            <a href="./cursos.html" aria-current="page">
+              <span>Cursos</span>
+              <span class="academy-nav__badge">Actual</span>
+            </a>
+          </li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+          <li><a href="./login.html">Iniciar sesión</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="courses-main">
+      <section class="courses-catalog" aria-labelledby="courses-page-title">
+        <!-- Definiciones SVG reutilizables para el mural en relieve -->
+        <svg class="courses-relief-defs" aria-hidden="true">
+          <symbol id="relief-html5" viewBox="0 0 48 48">
+            <path d="M9 6h30l-2.7 31.2L24 41l-12.3-3.8L9 6Z" fill="none" stroke="currentColor" stroke-width="2.4" />
+            <path d="M32 15H16l1 9h13.5l-1 9.5-5.5 2-5.5-2-.4-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="relief-css3" viewBox="0 0 48 48">
+            <path d="M9 6h30l-2.7 31.2L24 41l-12.3-3.8L9 6Z" fill="none" stroke="currentColor" stroke-width="2.4" />
+            <path d="M16 16h16l-8 8h7l-.9 9.5L24 36l-6.1-2.5-.4-4" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="relief-sass" viewBox="0 0 48 48">
+            <circle cx="24" cy="24" r="17" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M17 29c2.5 2 6.5 2 8-1s-5-6-3-10 7-4 10-1" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" />
+          </symbol>
+          <symbol id="relief-js" viewBox="0 0 48 48">
+            <rect x="7" y="7" width="34" height="34" rx="6" fill="none" stroke="currentColor" stroke-width="2.4" />
+            <path d="M21 20v11c0 2.5-1.5 3.5-3.5 3.5-1.4 0-2.3-.5-3-1.4M33 21.5c-.8-1-2-1.5-3.3-1.5-2 0-3.3 1-3.3 2.6 0 4 7 2.4 7 6.8 0 2-1.6 3.3-3.9 3.3-1.8 0-3.3-.7-4.2-2" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" />
+          </symbol>
+          <symbol id="relief-vite" viewBox="0 0 48 48">
+            <path d="M27 7L12 27h11l-2 14 15-20H25l2-14Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="relief-python" viewBox="0 0 48 48">
+            <path d="M24 8c-7 0-8 3.6-8 7.5V19h8v2H13.5C9.5 21 8 24 8 28s1.5 7 5.5 7H17v-4c0-3 2.4-5.5 5.5-5.5h7c2.8 0 4.5-2 4.5-4.8V15.5C34 11.2 31.5 8 24 8Z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" />
+            <path d="M24 40c7 0 8-3.6 8-7.5V29h-8v-2h10.5c4 0 5.5-3 5.5-7s-1.5-7-5.5-7H31v4c0 3-2.4 5.5-5.5 5.5h-7c-2.8 0-4.5 2-4.5 4.8v5.2C14 36.8 16.5 40 24 40Z" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="relief-sql" viewBox="0 0 48 48">
+            <ellipse cx="24" cy="13" rx="13" ry="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M11 13v11c0 2.8 5.8 5 13 5s13-2.2 13-5V13" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M11 24v11c0 2.8 5.8 5 13 5s13-2.2 13-5V24" fill="none" stroke="currentColor" stroke-width="2.2" />
+          </symbol>
+          <symbol id="relief-git" viewBox="0 0 48 48">
+            <rect x="24" y="5" width="26.8" height="26.8" rx="4" transform="rotate(45 24 5)" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="24" cy="18" r="2.8" fill="none" stroke="currentColor" stroke-width="2" />
+            <circle cx="24" cy="31" r="2.8" fill="none" stroke="currentColor" stroke-width="2" />
+            <circle cx="31" cy="24" r="2.8" fill="none" stroke="currentColor" stroke-width="2" />
+            <path d="M24 21v7M24 20l5 2.5" fill="none" stroke="currentColor" stroke-width="2" />
+          </symbol>
+          <symbol id="relief-ia" viewBox="0 0 48 48">
+            <path d="M24 7l3.5 11.5L39 22l-11.5 3.5L24 37l-3.5-11.5L9 22l11.5-3.5L24 7Z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" />
+            <circle cx="36" cy="12" r="2.2" fill="currentColor" />
+          </symbol>
+          <symbol id="relief-figma" viewBox="0 0 48 48">
+            <rect x="14" y="7" width="10" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <rect x="24" y="7" width="10" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <rect x="14" y="17" width="10" height="10" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="29" cy="22" r="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M19 27h5v5a5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5Z" fill="none" stroke="currentColor" stroke-width="2.2" />
+          </symbol>
+          <symbol id="relief-dom" viewBox="0 0 48 48">
+            <rect x="8" y="10" width="32" height="28" rx="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M17 20l-5 4 5 4M31 20l5 4-5 4M26 18l-4 12" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+          </symbol>
+          <symbol id="relief-api" viewBox="0 0 48 48">
+            <circle cx="14" cy="24" r="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="34" cy="15" r="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <circle cx="34" cy="33" r="5" fill="none" stroke="currentColor" stroke-width="2.2" />
+            <path d="M19 22l10-5M19 26l10 5" fill="none" stroke="currentColor" stroke-width="2.2" />
+          </symbol>
+        </svg>
+
+        <!-- Mural decorativo en relieve con contorno luminoso cian / naranja -->
+        <div class="courses-relief-wall" aria-hidden="true">
+          <div class="courses-relief-wall__grid">
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>JS</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Python</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>SQL</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>Figma</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>API</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Django</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>ES6+</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>SQL</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>Figma</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>REST</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Python</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>JS</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>DB</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>UX/UI</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>API</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Django</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>JS</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>SQL</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>Figma</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>REST</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Python</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>JS</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>DB</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>Figma</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>API</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-python" /></svg><span>Django</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-html5" /></svg><span>HTML5</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-sass" /></svg><span>Sass</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-js" /></svg><span>JS</span></div>
+
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-css3" /></svg><span>CSS3</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-vite" /></svg><span>Vite</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-sql" /></svg><span>SQL</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-git" /></svg><span>Git</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-ia" /></svg><span>IA</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-figma" /></svg><span>Figma</span></div>
+            <div class="courses-relief-tile courses-relief-tile--cyan"><svg viewBox="0 0 48 48"><use href="#relief-dom" /></svg><span>DOM</span></div>
+            <div class="courses-relief-tile courses-relief-tile--orange"><svg viewBox="0 0 48 48"><use href="#relief-api" /></svg><span>API</span></div>
+          </div>
+        </div>
+
+        <div class="courses-catalog__inner">
+          <header class="courses-hero">
+            <p class="courses-hero__badge">
+              <span class="courses-hero__badge-dot" aria-hidden="true"></span>
+              <span>Catálogo formativo · 4 programas prácticos</span>
+            </p>
+
+            <h1 id="courses-page-title" class="courses-hero__title">
+              Domina el desarrollo web
+              <span class="courses-hero__accent-cyan">frontend</span>,
+              <span class="courses-hero__accent-green">backend</span> e
+              <span class="courses-hero__accent-orange">inteligencia artificial</span>.
+            </h1>
+
+            <p class="courses-hero__description">
+              Formación orientada a proyectos reales, código limpio, diseño
+              responsive y herramientas actuales del sector. Elige el itinerario
+              que mejor encaja con tu objetivo profesional.
+            </p>
+          </header>
+
+          <div
+            class="courses-filters"
+            role="group"
+            aria-label="Filtrar cursos por especialidad"
+          >
+            <button
+              type="button"
+              class="courses-filter is-active"
+              data-course-filter="all"
+              aria-pressed="true"
+            >
+              Todos (4)
+            </button>
+            <button
+              type="button"
+              class="courses-filter"
+              data-course-filter="frontend"
+              aria-pressed="false"
+            >
+              Frontend
+            </button>
+            <button
+              type="button"
+              class="courses-filter"
+              data-course-filter="backend"
+              aria-pressed="false"
+            >
+              Backend
+            </button>
+            <button
+              type="button"
+              class="courses-filter"
+              data-course-filter="ia"
+              aria-pressed="false"
+            >
+              Agentes IA
+            </button>
+            <button
+              type="button"
+              class="courses-filter"
+              data-course-filter="diseno"
+              aria-pressed="false"
+            >
+              UX/UI + IA
+            </button>
+          </div>
+
+          <p class="courses-filters__status" aria-live="polite">
+            Mostrando los 4 programas del catálogo
+          </p>
+
+          <div class="courses-grid">
+            <article class="course-card course-card--catalog" data-category="ia">
+              <div class="course-card__top">
+                <div class="course-card__window" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="course-card__tag">Nuevo · Práctico</span>
+              </div>
+
+              <div class="course-card__heading">
+                <div class="course-card__icon-box">
+                  <img
+                    src="./icons/antigravity-icon.svg"
+                    alt=""
+                    width="30"
+                    height="30"
+                    class="course-card__icon"
+                  />
+                </div>
+
+                <h2 class="course-card__title">
+                  IA GOOGLE<br />
+                  <span>ANTIGRAVITY</span>
+                </h2>
+              </div>
+
+              <p class="course-card__description">
+                Aprende a desarrollar aplicaciones, automatizar flujos y revisar
+                código trabajando con agentes de inteligencia artificial.
+              </p>
+
+              <ul class="course-card__stack" aria-label="Tecnologías del curso">
+                <li>Agentes IA</li>
+                <li>Reglas</li>
+                <li>DevTools</li>
+                <li>Git</li>
+              </ul>
+
+              <p class="course-card__meta">
+                <span>Nivel: Intermedio</span>
+                <span aria-hidden="true">·</span>
+                <span>6 semanas</span>
+              </p>
+
+              <a class="course-card__link" href="./curso-antigravity.html">
+                <span>Ver curso</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="course-card course-card--catalog" data-category="diseno">
+              <div class="course-card__top">
+                <div class="course-card__window" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="course-card__tag">UX/UI + IA</span>
+              </div>
+
+              <div class="course-card__heading">
+                <div class="course-card__icon-box">
+                  <img
+                    src="./icons/design-ia-icon.svg"
+                    alt=""
+                    width="30"
+                    height="30"
+                    class="course-card__icon"
+                  />
+                </div>
+
+                <h2 class="course-card__title">
+                  DISEÑA CON<br />
+                  <span>IA</span>
+                </h2>
+              </div>
+
+              <p class="course-card__description">
+                Crea interfaces accesibles, sistemas de diseño y prototipos
+                profesionales apoyándote en herramientas de diseño e IA.
+              </p>
+
+              <ul class="course-card__stack" aria-label="Tecnologías del curso">
+                <li>Figma</li>
+                <li>UX/UI</li>
+                <li>WCAG AA</li>
+                <li>IA Visual</li>
+              </ul>
+
+              <p class="course-card__meta">
+                <span>Nivel: Inicial</span>
+                <span aria-hidden="true">·</span>
+                <span>5 semanas</span>
+              </p>
+
+              <a class="course-card__link" href="./curso-diseno-ia.html">
+                <span>Ver curso</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="course-card course-card--catalog" data-category="frontend">
+              <div class="course-card__top">
+                <div class="course-card__window" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="course-card__tag">Frontend · Base</span>
+              </div>
+
+              <div class="course-card__heading">
+                <div class="course-card__icon-box">
+                  <img
+                    src="./icons/frontend-icon.svg"
+                    alt=""
+                    width="30"
+                    height="30"
+                    class="course-card__icon"
+                  />
+                </div>
+
+                <h2 class="course-card__title">
+                  FRONTEND MODERNO<br />
+                  <span>HTML5, SASS &amp; JS</span>
+                </h2>
+              </div>
+
+              <p class="course-card__description">
+                Domina la semántica HTML5, Mobile First, arquitectura Sass 7-1,
+                accesibilidad WCAG, JavaScript modular y compilación con Vite.
+              </p>
+
+              <ul class="course-card__stack" aria-label="Tecnologías del curso">
+                <li>HTML5</li>
+                <li>Sass 7-1</li>
+                <li>JS ES6+</li>
+                <li>Vite</li>
+              </ul>
+
+              <p class="course-card__meta">
+                <span>Nivel: Desde cero</span>
+                <span aria-hidden="true">·</span>
+                <span>10 semanas</span>
+              </p>
+
+              <a class="course-card__link" href="./curso-frontend.html">
+                <span>Ver curso</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="course-card course-card--catalog" data-category="backend">
+              <div class="course-card__top">
+                <div class="course-card__window" aria-hidden="true">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+                <span class="course-card__tag">Backend · Full Stack</span>
+              </div>
+
+              <div class="course-card__heading">
+                <div class="course-card__icon-box">
+                  <img
+                    src="./icons/backend-icon.svg"
+                    alt=""
+                    width="30"
+                    height="30"
+                    class="course-card__icon"
+                  />
+                </div>
+
+                <h2 class="course-card__title">
+                  BACKEND<br />
+                  <span>PYTHON, DJANGO &amp; APIs</span>
+                </h2>
+              </div>
+
+              <p class="course-card__description">
+                Construye arquitecturas servidor seguras con Python, Django,
+                modelado de bases de datos relacionales, autenticación y APIs REST.
+              </p>
+
+              <ul class="course-card__stack" aria-label="Tecnologías del curso">
+                <li>Python</li>
+                <li>Django</li>
+                <li>SQL</li>
+                <li>API REST</li>
+              </ul>
+
+              <p class="course-card__meta">
+                <span>Nivel: Intermedio</span>
+                <span aria-hidden="true">·</span>
+                <span>10 semanas</span>
+              </p>
+
+              <a class="course-card__link" href="./curso-backend.html">
+                <span>Ver curso</span>
+                <span aria-hidden="true">→</span>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__top">
+        <div class="logo logo--compact logo--sm" aria-hidden="true">
+          <span class="logo__symbol">
+            <span class="logo__bracket">&lt;</span>
+            <span class="logo__slash">/</span>
+            <span class="logo__bracket">&gt;</span>
+          </span>
+
+          <span class="logo__name">
+            <span class="logo__co">co-</span>
+            <span class="logo__wecan">We<span>can</span></span>
+            <span class="logo__lab">.lab</span>
+          </span>
+        </div>
+
+        <nav
+          class="social-links social-links--compact"
+          aria-label="Redes sociales de co-Wecan.lab"
+        >
+          <ul class="social-links__list">
+            <li>
+              <a href="#" aria-label="GitHub">
+                <img src="./icons/github.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="LinkedIn">
+                <img src="./icons/linkedin.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Instagram">
+                <img src="./icons/instagram.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="Facebook">
+                <img src="./icons/facebook.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+            <li>
+              <a href="#" aria-label="X">
+                <img src="./icons/x.svg" alt="" width="20" height="20" />
+              </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Enlaces del pie de página">
+        <ul class="site-footer__links">
+          <li><a href="./home.html">Home</a></li>
+          <li><a href="./quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="./cursos.html">Cursos</a></li>
+          <li><a href="./blog.html">Blog</a></li>
+          <li><a href="./contacto.html">Contacto</a></li>
+          <li><a href="./registro.html">Registro</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-footer__bottom">
+        <p>© 2026 co-Wecan.lab</p>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/navigation.js"></script>
+    <script type="module" src="/src/js/course-filters.js"></script>
+  </body>
+</html>

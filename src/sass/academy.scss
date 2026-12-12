@@ -1,0 +1,40 @@
+// ==============================
+// BASE
+// ==============================
+
+@use "base/reset";
+@use "base/typography";
+
+// ==============================
+// LAYOUT
+// ==============================
+
+@use "layout/academy-header";
+@use "layout/navigation";
+@use "layout/footer";
+
+// ==============================
+// COMPONENTS
+// ==============================
+
+@use "components/logo";
+@use "components/buttons";
+@use "components/course-card";
+@use "components/news-card";
+@use "components/forms";
+@use "components/social-icons";
+
+// ==============================
+// PAGES
+// ==============================
+
+@use "pages/home";
+@use "pages/about";
+@use "pages/courses";
+@use "pages/course-detail";
+@use "pages/blog";
+@use "pages/news-detail";
+@use "pages/register";
+@use "pages/login";
+@use "pages/contact";
+@use "pages/legal";

@@ -1,0 +1,97 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// NEWS CARD — MOBILE FIRST
+// ==============================
+
+.news-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+
+  height: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(v.$color-white, 0.14);
+  border-radius: 14px;
+  background-color: rgba(v.$color-black, 0.85);
+
+  transition: border-color 0.2s ease, transform 0.2s ease,
+    box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: v.$color-cyan;
+    box-shadow: 0 0 14px rgba(v.$color-cyan, 0.18);
+    transform: translateY(-2px);
+
+    .news-card__arrow {
+      transform: translateX(3px);
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 3px;
+  }
+}
+
+.news-card__meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+
+  font-family: v.$font-secondary;
+  font-size: 11px;
+}
+
+.news-card__tag {
+  font-weight: 700;
+  color: v.$color-cyan;
+}
+
+.news-card__date {
+  color: #9fb1b3;
+}
+
+.news-card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.news-card__title {
+  font-family: v.$font-secondary;
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1.4;
+  color: v.$color-white;
+}
+
+.news-card__arrow {
+  flex-shrink: 0;
+  font-size: 18px;
+  font-weight: 700;
+  color: v.$color-orange;
+  transition: transform 0.2s ease;
+}
+
+@include m.tablet {
+  .news-card {
+    padding: 18px 20px;
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .news-card,
+  .news-card__arrow {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
+  }
+}

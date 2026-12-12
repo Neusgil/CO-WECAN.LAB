@@ -1,0 +1,17 @@
+<svg width="72" height="72" viewBox="0 0 72 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="6" y="10" width="60" height="52" rx="10" stroke="url(#frontend_grad)" stroke-width="4.2"/>
+  <path d="M6 24H66" stroke="url(#frontend_grad)" stroke-width="3.8"/>
+  <circle cx="15" cy="17" r="2.4" fill="#FF7A00"/>
+  <circle cx="24" cy="17" r="2.4" fill="#00E58B"/>
+  <circle cx="33" cy="17" r="2.4" fill="#00E5E5"/>
+  <path d="M26 35L17 44L26 53" stroke="#00E5E5" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M46 35L55 44L46 53" stroke="#FF7A00" stroke-width="4.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M39.5 32L32.5 55" stroke="#00E58B" stroke-width="4.2" stroke-linecap="round"/>
+  <defs>
+    <linearGradient id="frontend_grad" x1="6" y1="10" x2="66" y2="62" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00E5E5"/>
+      <stop offset="0.5" stop-color="#00E58B"/>
+      <stop offset="1" stop-color="#FF7A00"/>
+    </linearGradient>
+  </defs>
+</svg>

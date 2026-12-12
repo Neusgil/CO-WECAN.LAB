@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="co-Wecan.lab, academia de desarrollo web para aprender programación, crear proyectos reales y construir tu futuro como desarrollador."
+    />
+    <meta property="og:title" content="co-Wecan.lab | Academia de Desarrollo Web" />
+    <meta
+      property="og:description"
+      content="Aprende hoy, construye tu futuro. Academia de desarrollo web Frontend, Full Stack e IA."
+    />
+    <meta property="og:type" content="website" />
+
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="stylesheet" href="/src/sass/style.scss" />
+
+    <title>co-Wecan.lab | Academia de Desarrollo Web</title>
+  </head>
+
+  <body class="cover-page">
+    <a class="skip-link" href="#main-content">Saltar al contenido principal</a>
+
+    <header class="header">
+      <a
+        class="logo logo--compact"
+        href="./index.html"
+        aria-label="co-Wecan.lab - Inicio"
+      >
+        <span class="logo__symbol" aria-hidden="true">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__name">
+          <span class="logo__co">co-</span>
+          <span class="logo__wecan">We<span>can</span></span>
+          <span class="logo__lab">.lab</span>
+        </span>
+      </a>
+
+      <div class="header__controls">
+        <a class="btn btn--outline-orange btn--sm header__cta" href="./registro.html">
+          <span>Empieza ya</span>
+          <span class="header__cta-arrow" aria-hidden="true">→</span>
+        </a>
+
+        <button
+          class="header__toggle"
+          type="button"
+          aria-label="Abrir menú"
+          aria-expanded="false"
+          aria-controls="cover-navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav
+        id="cover-navigation"
+        class="header__nav"
+        aria-label="Navegación principal"
+        hidden
+      >
+        <ul class="header__menu">
+          <li>
+            <a href="./home.html">Home</a>
+          </li>
+
+          <li>
+            <a href="./cursos.html">Cursos</a>
+          </li>
+
+          <li>
+            <a href="./contacto.html">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content" class="cover">
+      <div class="binary-background" aria-hidden="true"></div>
+
+      <section class="cover__content" aria-labelledby="cover-title">
+        <p class="cover__prompt" aria-hidden="true">
+          <span class="cover__prompt-symbol">$</span>
+          <span>init co-wecan.lab</span>
+          <span class="cover__prompt-flag">--academia-web</span>
+        </p>
+
+        <h1 id="cover-title" class="cover__title">
+          Academia de Desarrollo Web
+        </h1>
+
+        <p class="cover__slogan">
+          <span class="cover__slogan-line">
+            <span class="cover__slogan-learn">Aprende</span>
+            <span class="cover__slogan-today">hoy.</span>
+          </span>
+
+          <span class="cover__slogan-line">
+            <span class="cover__slogan-build">Construye</span>
+            <span class="cover__slogan-future">tu futuro.</span>
+          </span>
+        </p>
+
+        <div class="cover__actions">
+          <a class="btn btn--primary" href="./home.html">
+            <span>Entrar a la academia</span>
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <a class="btn btn--secondary" href="./cursos.html">
+            <span>Ver cursos</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </section>
+
+      <nav
+        class="social-links cover__social"
+        aria-label="Redes sociales de co-Wecan.lab"
+      >
+        <ul class="social-links__list">
+          <li>
+            <a href="#" aria-label="GitHub">
+              <img src="./icons/github.svg" alt="" width="24" height="24" />
+            </a>
+          </li>
+
+          <li>
+            <a href="#" aria-label="LinkedIn">
+              <img src="./icons/linkedin.svg" alt="" width="24" height="24" />
+            </a>
+          </li>
+
+          <li>
+            <a href="#" aria-label="Instagram">
+              <img src="./icons/instagram.svg" alt="" width="24" height="24" />
+            </a>
+          </li>
+
+          <li>
+            <a href="#" aria-label="Facebook">
+              <img src="./icons/facebook.svg" alt="" width="24" height="24" />
+            </a>
+          </li>
+
+          <li>
+            <a href="#" aria-label="X">
+              <img src="./icons/x.svg" alt="" width="24" height="24" />
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </main>
+
+    <footer class="cover-footer">
+      <div class="logo logo--compact logo--sm cover-footer__brand" aria-hidden="true">
+        <span class="logo__symbol">
+          <span class="logo__bracket">&lt;</span>
+          <span class="logo__slash">/</span>
+          <span class="logo__bracket">&gt;</span>
+        </span>
+
+        <span class="logo__name">
+          <span class="logo__co">co-</span>
+          <span class="logo__wecan">We<span>can</span></span>
+          <span class="logo__lab">.lab</span>
+        </span>
+      </div>
+
+      <p class="cover-footer__copyright">
+        © 2026
+        <span class="cover-footer__mobile-name">co-Wecan.lab</span>
+        <span aria-hidden="true">·</span>
+        <a href="./aviso-legal.html">Aviso legal</a>
+      </p>
+    </footer>
+
+    <script type="module" src="/src/js/binary-background.js"></script>
+    <script type="module" src="/src/js/navigation.js"></script>
+  </body>
+</html>

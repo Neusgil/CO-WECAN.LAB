@@ -1,0 +1,221 @@
+@use "../abstracts/variables" as v;
+@use "../abstracts/mixins" as m;
+
+// ==============================
+// HEADER (COVER MINIMALISTA)
+// ==============================
+
+.header {
+  position: relative;
+  z-index: 20;
+
+  width: 100%;
+  padding: clamp(8px, 1.6dvh, 12px) 16px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+
+  border-bottom: 1px solid rgba(v.$color-white, 0.1);
+  background: rgba(v.$color-dark-navy, 0.95);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+}
+
+.header__controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
+.header__cta-arrow {
+  display: none;
+}
+
+.header__toggle {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+
+  width: 40px;
+  height: 40px;
+  padding: 8px;
+
+  border: 1px solid rgba(v.$color-white, 0.22);
+  border-radius: 8px;
+  background: transparent;
+
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+
+  span {
+    display: block;
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background-color: v.$color-white;
+    transition: background-color 0.2s ease;
+  }
+
+  &:hover {
+    border-color: v.$color-cyan;
+    background: rgba(v.$color-cyan, 0.08);
+
+    span {
+      background-color: v.$color-cyan;
+    }
+  }
+
+  &:focus-visible {
+    outline: 2px solid v.$color-yellow;
+    outline-offset: 2px;
+  }
+}
+
+.header__nav {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  right: 0;
+  z-index: 25;
+
+  padding: 20px 16px;
+  border-bottom: 1px solid rgba(v.$color-cyan, 0.35);
+  background: rgba(v.$color-dark-navy, 0.95);
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  box-shadow: 0 18px 36px rgba(v.$color-black, 0.75);
+
+  font-family: v.$font-secondary;
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.header__menu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 6px 4px;
+    border-radius: 6px;
+
+    font-size: 15px;
+    font-weight: 400;
+    color: #e4eff1;
+
+    transition: color 0.2s ease, text-shadow 0.2s ease;
+
+    &:hover {
+      color: v.$color-orange;
+      text-shadow: 0 0 8px rgba(v.$color-orange, 0.55);
+    }
+
+    &:focus-visible {
+      outline: 2px solid v.$color-yellow;
+      outline-offset: 3px;
+    }
+  }
+}
+
+// ==============================
+// TABLET
+// ==============================
+
+@include m.tablet {
+  .header {
+    padding: clamp(10px, 1.8dvh, 16px) 32px;
+    gap: 24px;
+
+    .logo--compact {
+      gap: 10px;
+
+      .logo__symbol {
+        font-size: 24px;
+      }
+
+      .logo__slash {
+        font-size: 26px;
+      }
+
+      .logo__name {
+        font-size: 17px;
+      }
+    }
+  }
+
+  .header__toggle {
+    display: none;
+  }
+
+  .header__nav,
+  .header__nav[hidden] {
+    display: block;
+    position: static;
+    order: 2;
+    margin-left: auto;
+
+    padding: 0;
+    border-bottom: 0;
+    background: transparent;
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+    box-shadow: none;
+  }
+
+  .header__menu {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+
+    a {
+      min-height: 36px;
+      font-size: 14px;
+    }
+  }
+
+  .header__controls {
+    order: 3;
+    gap: 0;
+  }
+
+  .header__cta {
+    padding: 8px 16px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+
+  .header__cta-arrow {
+    display: inline;
+  }
+}
+
+// ==============================
+// DESKTOP
+// ==============================
+
+@include m.desktop {
+  .header {
+    padding: clamp(12px, 2dvh, 18px) max(48px, calc((100% - 1280px) / 2));
+  }
+
+  .header__menu {
+    gap: 32px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .header__toggle,
+  .header__toggle span,
+  .header__menu a {
+    transition: none;
+  }
+}
