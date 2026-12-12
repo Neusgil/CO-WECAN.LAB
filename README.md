@@ -57,7 +57,7 @@ Proyecto web **frontend multipágina** correspondiente a la **Fase 1** de la aca
 
 - **Diseño Mobile First:** base en `375 px` y breakpoints adaptativos en `768 px` (tablet) y `1200 px` (desktop), con control de desbordamientos horizontales y jerarquía de espaciados entre bloques y footer.
 - **Accesibilidad (criterios WCAG 2.2 AA):** HTML semántico, indicadores de foco visibles, etiquetas `<label>` asociadas a sus controles, atributos `aria-expanded` / `aria-pressed` en componentes interactivos y textos alternativos descriptivos en imágenes.
-- **SEO técnico:** jerarquía única de `<h1>` y subtítulos por página, `<title>` y `<meta name="description">` específicos, directiva `noindex, follow` en páginas utilitarias/legales (`login.html`, `registro.html`, `aviso-legal.html`), dimensiones explícitas (`width` y `height`) en todas las imágenes y marcado estructurado **Schema.org (`JSON-LD`)** en `home.html` (`EducationalOrganization`), las 4 fichas `curso-*.html` (`Course` + `Offer`) y las 4 noticias `noticia-*.html` (`BlogPosting`).
+- **SEO técnico:** jerarquía única de `<h1>` y subtítulos por página, `<title>`, `<meta name="description">`, `<link rel="canonical">`, `og:url` y `og:image` en las páginas públicas, directiva `noindex, follow` en páginas utilitarias/legales (`login.html`, `registro.html`, `aviso-legal.html`), archivos `robots.txt` y `sitemap.xml` en `public/`, dimensiones explícitas (`width` y `height`) en todas las imágenes y marcado estructurado **Schema.org (`JSON-LD`)** en `home.html` (`EducationalOrganization`), las 4 fichas `curso-*.html` (`Course` + `Offer`) y las 4 noticias `noticia-*.html` (`BlogPosting`).
 
 ---
 
@@ -91,6 +91,8 @@ co-wecan-academy/
 │       └── deploy-pages.yml
 ├── public/
 │   ├── favicon.svg
+│   ├── robots.txt
+│   ├── sitemap.xml
 │   ├── fonts/
 │   │   ├── ibm-plex-mono/
 │   │   └── jetbrains-mono/
@@ -140,4 +142,4 @@ npm run preview
 ## Enlaces del proyecto
 
 - **Repositorio en GitHub:** [Neusgil/CO-WECAN.LAB](https://github.com/Neusgil/CO-WECAN.LAB)
-- **GitHub Pages:** *(Pendiente de añadir la URL de publicación)*
+- **GitHub Pages:** [co-Wecan.lab en vivo](https://neusgil.github.io/CO-WECAN.LAB/)
