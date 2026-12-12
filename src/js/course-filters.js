@@ -2,7 +2,7 @@
 // FILTRADO ACCESIBLE DE CURSOS
 // ==============================
 
-export function initCourseFilters() {
+function initCourseFilters() {
   const filterButtons = Array.from(
     document.querySelectorAll("[data-course-filter]")
   );

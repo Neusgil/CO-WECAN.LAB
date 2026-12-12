@@ -169,10 +169,6 @@ body.news-detail-page {
   }
 }
 
-.news-article__img--top {
-  object-position: top center;
-}
-
 .news-article__content {
   min-width: 0;
   display: flex;
@@ -249,6 +245,7 @@ body.news-detail-page {
   height: 56px;
   border-radius: 50%;
   object-fit: cover;
+  object-position: top center;
   border: 2px solid v.$color-orange;
   flex-shrink: 0;
 }

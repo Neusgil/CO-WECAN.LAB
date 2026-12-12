@@ -2,7 +2,7 @@
 // FILTRADO ACCESIBLE DEL BLOG
 // ==============================
 
-export function initBlogFilters() {
+function initBlogFilters() {
   const filterButtons = Array.from(
     document.querySelectorAll("[data-blog-filter]")
   );
