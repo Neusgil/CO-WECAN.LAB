@@ -86,6 +86,9 @@ co-wecan-academy/
 ├── package-lock.json
 ├── vite.config.mjs
 ├── README.md
+├── .github/
+│   └── workflows/
+│       └── deploy-pages.yml
 ├── public/
 │   ├── favicon.svg
 │   ├── fonts/
