@@ -4,6 +4,12 @@ Proyecto web **frontend multipágina** correspondiente a la **Fase 1** de la aca
 
 > **Estado del proyecto:** Fase 1 (frontend académico estático). No incluye backend, base de datos ni autenticación real en servidor (previstos para una futura Fase 2 independiente).
 
+## Vista previa
+
+[![Vista previa de co-Wecan.lab](./docs/preview-co-wecan-lab.png)](https://neusgil.github.io/CO-WECAN.LAB/)
+
+🌐 **[Ver demo online](https://neusgil.github.io/CO-WECAN.LAB/)**
+
 ---
 
 ## Stack tecnológico (Fase 1)
